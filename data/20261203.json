@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-03",
+  "weekday": "周四",
+  "lunar": "农历十月廿五",
+  "cover_quote": "天行健，君子以自强不息。—— 《周易》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "亚马逊开源万亿参数模型",
+          "body": "亚马逊在AWS re:Invent大会发布自研开放权重模型Ergo，拥有1.1万亿参数，编程基准DeepSWE跑分超越Claude与GPT-6，仅次于月之暗面Kimi。这标志美国企业重新杀入开源大模型赛道，此前该领域由中国模型主导，开放权重竞争正转向商业模式与云服务之争。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17328"
+        },
+        {
+          "id": "02",
+          "title": "Gemini逆袭靠自我改进",
+          "body": "谷歌DeepMind新任掌门人卡武克丘奥卢透露，Gemini近期逆袭的关键是递归自我改进，AI已开始自主运行部分实验并参与下一代模型研发。其算法发现系统AlphaEvolve释放了谷歌0.7%的算力。这显示AI研发正从人类主导转向AI自我加速，为通往通用人工智能提供新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17317"
+        },
+        {
+          "id": "03",
+          "title": "谷歌语音模型提速三倍",
+          "body": "谷歌发布语音模型Gemini 4 Live及实时翻译版，响应速度较上一代提升约三倍，可在用户话音未落时抢先作答。此举将AI语音交互延迟压缩到近乎自然对话的水平，推动语音助手与实时翻译进入更低时延的实用阶段，加剧大厂在多模态对话市场的竞争，语音交互正成为大模型新战场。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/rss/index.xml"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "芯片布线新材料替代铜",
+          "body": "斯坦福大学团队开发出一种越细电阻率反而越低的材料，用于替代芯片内部的铜布线。随着制程进入纳米级，铜导线变细后电阻飙升，布线延迟已成为制约芯片性能的瓶颈。新材料的反常特性有望打破这一限制，为后摩尔时代的芯片性能提升开辟新路径，被视为延续摩尔定律的关键路径。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com"
+        },
+        {
+          "id": "05",
+          "title": "英伟达拟收购扩散模型初创",
+          "body": "据媒体报道，英伟达拟以至少5亿美元收购扩散模型初创Inception，其自研的Mercury模型并行生成token，输出速度比自回归架构快约十倍。微软、SpaceX也曾接洽该公司。这笔收购意在为智能体和物理AI等低延迟场景补上差异化拼图，强化英伟达在推理端的布局。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17321"
+        },
+        {
+          "id": "06",
+          "title": "英伟达携手SpaceX太空算力",
+          "body": "英伟达与SpaceX宣布合作，计划将搭载英伟达GPU的数据中心送入太空轨道运行。此举把AI算力基础设施从地面延伸到近地轨道，有望提供全天候、低延迟的算力服务。这标志算力竞争从地面数据中心迈向太空，为卫星互联网与边缘AI开辟新场景，太空算力商业化进程由此提速。",
+          "source": "Hacker News",
+          "source_url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "固态氖量子双比特操控",
+          "body": "西湖大学李新浩团队在固态氖上实现悬浮电子量子比特的双比特相干操控，相关成果发表于《自然·物理》等期刊。该平台单比特门保真度达99.97%，并能在较高温度下保持相干，有望简化量子芯片的电极设计。这使量子计算向多比特规模化迈进关键一步，为量子计算规模化提供新平台。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17327"
+        },
+        {
+          "id": "08",
+          "title": "Isar研发超重型火箭",
+          "body": "德国初创公司Isar Aerospace在完成欧洲首次纯商业轨道发射三个月后，宣布研发运力达50吨的超重型火箭Spectrum Super Heavy，超过蓝色起源New Glenn并两倍于阿丽亚娜64。这标志欧洲商业航天向重型运力迈进，有望打破美国在超重型火箭领域的主导，增强欧洲自主进入太空的能力。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com"
+        },
+        {
+          "id": "09",
+          "title": "NSA建议迁移后量子密码",
+          "body": "美国国家安全局发布建议，呼吁各界立即启动向抗量子密码的迁移，以防范未来量子计算机破解现有RSA等公钥密码体系的风险。这是美国官方对量子威胁最直接的正式回应，标志后量子密码迁移从技术准备进入强制落地阶段，将对全球互联网与金融加密基础设施产生深远影响。",
+          "source": "Hacker News",
+          "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "默沙东司美格鲁肽新工艺",
+          "body": "默沙东团队在《自然》发表连续多肽合成新工艺，借鉴核糖体方向用无保护氨基酸连续拼接，将分离次数降至传统路线的十分之一。团队据此全合成司美格鲁肽等长肽，推算工厂级单日产能超400公斤。此举有望破解GLP-1减肥药原料药供应瓶颈，从源头降低制造成本。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17311"
+        },
+        {
+          "id": "11",
+          "title": "烟草叶合成抗癌紫杉醇",
+          "body": "哥本哈根大学团队将红豆杉的二十余个基因导入本氏烟草，成功在叶片中合成抗癌药紫杉醇，产量经优化提升超500倍，达到与红豆杉树皮相当的水平。这为化疗药物的生物合成提供了更快的生产平台，有望摆脱对珍稀树种的依赖，降低紫杉醇制造成本并稳定供应，为合成生物学制药树立范例。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17310"
+        },
+        {
+          "id": "12",
+          "title": "谷歌开源虚拟细胞模型",
+          "body": "谷歌DeepMind开源细胞扰动预测模型CellGemma，仅45亿参数即可在单卡运行。团队用它完成超百万次虚拟实验，成功筛出可增敏CAR-T细胞疗法杀伤实体瘤的候选药物。这验证了虚拟细胞加速药物研发的可行性，为AI驱动的精准医疗与实体瘤免疫治疗开辟新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17322"
+        }
+      ]
+    }
+  ]
+}
