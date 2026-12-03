@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-04",
+  "weekday": "周五",
+  "lunar": "农历十月廿六",
+  "cover_quote": "锲而不舍，金石可镂。—— 《荀子》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "AI调用人类新协作范式",
+          "body": "人大高瓴AI学院博士生董冠霆提出人机协作新范式：AI主导任务执行，人在关键节点作为被调用的专家工具介入。他指出当前协作智能体以智能为中心而非用户需求，模型与Harness框架割裂，导致聪明与好用不同步。这预示人机交互正从单向派任务迈向深度协作，或将重塑智能体产品的设计逻辑。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17334"
+        },
+        {
+          "id": "02",
+          "title": "谷歌AI证明哈德维格猜想",
+          "body": "谷歌研究院与伊利诺伊大学团队用Gemini 4 Carbon框架，以约6页证明解决困扰数学界70年的三维哈德维格覆盖猜想：任何三维凸体最多8颗卫星即可完全照亮。核心思路由AI独立构建并经Lean 4形式化验证，几乎全用经典初等几何工具。这展示AI长周期复杂推理能力，也为更高维度的猜想留下开放问题。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17323"
+        },
+        {
+          "id": "03",
+          "title": "AI挤爆美国公共信息系统",
+          "body": "AI正挤爆美国公共记录系统。数据初创公司每日提交成百上千份申请挖掘政府数据，联邦机构去年收到170万份信息自由申请创纪录，其中教育部至少29%由AI生成。申请激增令本就人手紧张的政府机构不堪重负，多州立法降低拒绝门槛。这引发公共透明度与行政效率之间的深层矛盾。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17308"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "黄仁勋国会听证九大时刻",
+          "body": "英伟达CEO黄仁勋赴参议院银行委员会作证约三小时，就AI芯片出口等国家安全问题接受质询。这是他被曝与疑似中国间谍有染后的首次公开听证，他姿态低调并承认错误。此番听证凸显AI芯片已成为中美科技博弈的核心筹码，出口管制的走向牵动全球半导体产业格局。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+        },
+        {
+          "id": "05",
+          "title": "AMD新增七款锐龙芯片",
+          "body": "AMD在无发布会的情况下为锐龙8000桌面系列新增七款处理器，均基于既有Zen 4架构。新芯片以更高性价比补齐产品线，覆盖主流装机需求。此举被视为AMD巩固桌面CPU份额、在英特尔持续承压之际进一步扩大优势的举措，将加剧双方在消费级市场的竞争。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
+        },
+        {
+          "id": "06",
+          "title": "端到端物理世界模拟器",
+          "body": "北京物原科技发布端到端物理世界模拟器TensorOrbit，首次实现2分钟长程物理交互预测，可零真机闭环迭代策略。其在10项任务中真机成功率达85%，接近真机试错的88%，却将训练时间从数天压缩到约2小时，且10秒即可从单张照片构建可交互环境。这有望把具身智能训练从昂贵人工采集转向可批量复制的数字工厂。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17320"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "中国太空武器测试获证实",
+          "body": "五角大楼证实中国近期测试了一种天基武器，进一步加速太空军事化进程。此次轨道测试是继中方此前承认相关行动后的又一明确信号，显示反卫星与在轨对抗能力正快速走向成熟。这加剧了大国间太空军备竞赛，也为长期缺乏有效约束的太空安全治理提出更紧迫的挑战。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+        },
+        {
+          "id": "08",
+          "title": "亚马逊签史上最大发射单",
+          "body": "亚马逊与蓝色起源达成史上最大发射合同，计划用120次发射将超5000颗下一代宽带卫星送入轨道，刷新亚马逊此前保持的纪录。这笔巨单为蓝色起源New Glenn火箭锁定海量任务，也标志亚马逊Kuiper宽带星座加速部署。此举将深刻改变商业发射市场格局，进一步挤压传统供应商的空间。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+        },
+        {
+          "id": "09",
+          "title": "Claude攻克百年数学难题",
+          "body": "Anthropic内部版Claude独立构造出希尔伯特空间不变子空间问题的反例，以仅5页论文给出否定回答并经Lean 4形式化验证，署名即为Claude与Anthropic。菲尔兹奖得主高尔斯称该百年悬案就此终结，但结论与此前肯定性证明冲突，仍需独立审验。这标志AI首次独立攻克顶级纯数学难题，相关密码学恐慌则属虚惊。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17330"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "基因失效致矮17厘米",
+          "body": "再生元遗传学中心在《自然》发表研究，分析超145万成年人数据，找出207个身高相关基因，其中17个罕见基因突变效应惊人。软骨蛋白基因ACAN一旦失效平均使人矮近17厘米，而FBN1突变则增高约11厘米但伴随马凡氏综合征。这为侏儒症等生长障碍的机制研究和精准诊疗提供了新线索。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17331"
+        },
+        {
+          "id": "11",
+          "title": "AI巨头争抢生物数据",
+          "body": "Anthropic、OpenAI正密集接触生物科技公司求购专有科学数据授权，但多数企业担心养虎为患而拒绝。生物数据封闭且高度依赖湿实验，成为AI制药的真正瓶颈，部分初创宁与诺华等大药企合作换取更高对价。这推动AI制药从算法之争转向数据之争，巨头纷纷转向并购与自建湿实验室破局。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17332"
+        },
+        {
+          "id": "12",
+          "title": "新一代仿生手感知触觉",
+          "body": "犹他大学临床试验中，截肢者戴维森通过神经电极连接的仿生LUKE手臂重获触觉，成为首位将设备带回家独立使用的受试者。双向神经接口既控制运动又反馈压力，使他能精细处理葡萄、鸡蛋等物体。这验证触觉反馈假肢的实用价值，为相关设备获批上市并纳入医保铺平道路。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17309"
+        }
+      ]
+    }
+  ]
+}
