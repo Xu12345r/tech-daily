@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-06",
+  "weekday": "周日",
+  "lunar": "农历十月廿八",
+  "cover_quote": "删繁就简三秋树，领异标新二月花。—— 郑板桥",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "OpenAI财务承压急谋上市",
+          "body": "OpenAI被曝要求员工优先推进短期内能带来收入的项目，而非一味扩大用户规模，为明年上市铺路。这显示公司在巨额算力与研发投入下正承受现实的盈利压力，经营重心从烧钱换增长转向商业变现。作为AI行业的标杆，其财务转向折射出大模型赛道整体从扩张期步入盈利考验期。",
+          "source": "TechXplore",
+          "source_url": "https://techxplore.com/news/2026-12-openai-pressure-ipo.html"
+        },
+        {
+          "id": "02",
+          "title": "Mistral推编码智能体",
+          "body": "法国AI实验室Mistral发布编码智能体Vibe，主打对大型复杂代码库的理解与整体修改，而非局限于单文件补全。这标志着欧洲AI公司正式加入编码智能体赛道的竞争，与OpenAI和Anthropic的同类产品正面交锋。AI编程助手正从代码补全迈向全仓库级自主工程，有望进一步改变软件开发的分工与效率。",
+          "source": "Hacker News",
+          "source_url": "https://mistral.ai/products/vibe/"
+        },
+        {
+          "id": "03",
+          "title": "加州立法可要求人工客服",
+          "body": "加州出台新规，自2027年起，年营收超5亿美元的大企业须在15分钟内为消费者转接人工客服，且聊天机器人必须明确披露其AI身份。此举回应了公众对AI客服推诿与死循环的不满，用法律为自动化服务划出底线。作为全美首部此类立法，它可能带动更多州效仿，重塑企业客服系统的设计方向。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "台积电美国第五厂开工",
+          "body": "台积电在亚利桑那州凤凰城为第五座美国晶圆厂举行奠基，特朗普与苹果库克、AMD苏姿丰、博通及高通等高管出席。该厂将首次在美国量产3纳米先进制程，苹果称自己是台积电亚利桑那的最大客户。此举加速先进制程产能向美国本土回流，被视为美方强化半导体供应链自主的关键一步。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        },
+        {
+          "id": "05",
+          "title": "光子芯片量子效率近99%",
+          "body": "加州大学圣塔芭芭拉分校与初创公司Nexus Photonics在《自然》刊文，研发出晶圆级III-V族与氮化硅异质集成的光子平台，单光子探测量子效率逼近99%。团队用无胶直接键合与锥形耦合器化解层间耦合难题，并产出高亮度纠缠光源。这为量子计算与量子通信的大规模量产打下核心硬件基础。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17339"
+        },
+        {
+          "id": "06",
+          "title": "液态金属防伪指纹",
+          "body": "韩国KAIST团队研发出液态金属防伪材料，其指纹只在加热时显现并随时间变化，还会生成诱饵指纹迷惑AI克隆。传统防伪标识易被扫描复制，而这种隐藏的热指纹让造假者与AI都难以仿冒真品。该技术有望用于奢侈品、证件与高价值商品的防伪认证，为对抗AI驱动的造假提供新手段。",
+          "source": "TechXplore",
+          "source_url": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "盖亚发布20亿星图",
+          "body": "欧洲航天局的银河测绘卫星盖亚发布其11年任务累计观测数据的一半，绘制出涵盖约20亿颗恒星的星图。新数据还发现数千个可能的系外行星，以及迄今数量最多的休眠黑洞。这份迄今最完整的银河巡天图景，将深刻影响天文学家对恒星演化、银河结构与黑洞分布的理解。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+        },
+        {
+          "id": "08",
+          "title": "亚马逊补卫星发射运力",
+          "body": "联合发射联盟的火神火箭上月发射失败后，亚马逊正加紧为其卫星互联网星座补充发射运力，以保障组网进度。德国Isar Aerospace也在扩建发射场并研发新火箭，谋求更高运力目标。这显示商业航天竞争进入运力与可靠性并重的阶段，单一火箭失利会迅速传导为整个星座部署的进度风险。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
+        },
+        {
+          "id": "09",
+          "title": "火星陨石坑现冰川",
+          "body": "科学家在火星陨石坑内部发现一组罕见的冰川，其末端形成高耸的冰岩峭壁。这些冰体既记录了火星过去的气候演化，也可能成为未来载人任务就地利用的水资源。相关研究有助于回答火星水冰如何分布与保存的问题，也为未来火星基地的选址与取水方案提供了关键参考。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "诺和诺德启用AI实验室",
+          "body": "制药巨头诺和诺德在美国沃尔瑟姆启用投资2.5亿美元的「未来实验室」，整合机器人、自动化与AI，实现全天候高通量实验。该实验室由合成生物学公司Ginkgo承建，是其首次拿到顶级药企的自主实验室大单。标准化实验数据可直接回流训练AI模型，标志制药研发从人工试错加速转向自动化闭环。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17338"
+        },
+        {
+          "id": "11",
+          "title": "陶瓷催化剂CO2转氢",
+          "body": "韩国KAIST团队开发出陶瓷催化剂，可在转化二氧化碳制化学品与电解水制氢两种反应间灵活切换，并保持稳定运行。这意味着工厂排放的二氧化碳能被转化为有价值原料，同时按需生产氢燃料。该技术为碳捕集利用与绿氢制备提供了更灵活的路径，有望降低工业脱碳的综合成本。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"
+        },
+        {
+          "id": "12",
+          "title": "脑机接口鸽子跑航拍",
+          "body": "俄罗斯神经科技公司Neiry启动「生物无人机」商业试运营，通过脑部植入电极远程操控鸽子航拍，单次续航可达10小时、航程超100公里。鸽子靠自身代谢飞行且无需飞行许可，被用于测绘与线路巡检。但侵入式手术的动物伦理、隐蔽拍摄的隐私隐患及潜在军事用途，也引发外界警惕。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17340"
+        }
+      ]
+    }
+  ]
+}
