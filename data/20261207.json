@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-07",
+  "weekday": "周一",
+  "lunar": "农历十月廿九",
+  "cover_quote": "苟日新，日日新，又日新。—— 《礼记》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "谷歌2.8万论文转形式化代码",
+          "body": "谷歌DeepMind用Gemini 4将2004年以来arXiv上近2.8万篇数学与计算机论文自动转写成Lean 4形式化代码，其中1109篇被标注为关键结论被证伪。这是迄今最大规模的形式化数学库，比官方库Mathlib大十倍，为AI推理提供可复用定理底座。但学者质疑AI翻译可能误读原论文，约两成多证伪实为作者早已修复的旧版问题。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17343"
+        },
+        {
+          "id": "02",
+          "title": "苹果拟建AI智能体应用商店",
+          "body": "据彭博社Mark Gurman报道，苹果正加速把Siri改造成完全智能体的AI助手，并可能为第三方AI智能体服务打造一个独立的App Store。这标志着苹果从封闭生态转向开放智能体分发，开发者有望借此触达数十亿iPhone用户。此举将重塑AI应用分发格局，与OpenAI、谷歌竞逐智能体生态主导权。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        },
+        {
+          "id": "03",
+          "title": "英国情报主管警告AI风险",
+          "body": "英国间谍机构负责人周六警告，AI可能带来潜在的灾难性风险，世界应做好迎接广泛而复杂网络干扰期的准备。这是西方情报界高层对AI安全威胁的最新表态，凸显各国已将AI视为国家安全核心变量。此番预警或推动更严格的AI监管与网络防御投入，加速全球AI安全治理进程。",
+          "source": "TechXplore",
+          "source_url": "https://techxplore.com/news/2026-12-british-spy-chief-ai-catastrophic.html"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "英伟达控制失效延迟财报",
+          "body": "英伟达周五披露，因涉及CEO黄仁勋与一名前销售高管的未披露关系，公司内部财务控制存在重大缺陷，并推迟发布季度财报。这使黄仁勋继国会听证后再陷合规风波，暴露AI芯片巨头高速扩张中的治理短板。投资者对治理风险高度敏感，事件可能拖累股价并引发监管进一步审查。",
+          "source": "TechXplore",
+          "source_url": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html"
+        },
+        {
+          "id": "05",
+          "title": "英特尔确认超线程漏洞",
+          "body": "英特尔确认其Alder Lake、Raptor Lake与Meteor Lake等多款CPU的超线程技术存在无法修复的安全漏洞，攻击者可能利用共享执行资源窃取敏感数据。超线程是提升多任务性能的关键技术，此次漏洞暴露出性能与安全难以两全。由于属硬件级缺陷，用户或需关闭超线程以规避风险，同时承受性能损失。",
+          "source": "Hacker News",
+          "source_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+        },
+        {
+          "id": "06",
+          "title": "微波炉20秒烧出环保水泥",
+          "body": "加州大学伯克利分校与斯坦福团队在《自然》发文，将掺碳纤维的水泥原料放进微波炉20秒，利用高温等离子体烧出与商用产品无异的水泥，热效率达80%。该技术旨在回收废旧水泥，可将每吨碳排放从约900公斤降至86公斤。团队已成立初创公司Circalite推进商业化，为高碳排水泥行业开辟减碳新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17342"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "首次观测到光的时间反射",
+          "body": "物理学家首次在实验中观测到光的时间反射现象——光不再从空间界面反弹，而是在介质性质随时间突变时发生反射。这是时间边界光学领域的标志性实验，验证了长期以来的理论预言，为时间晶体与时间域光调控打开新可能。成果有望催生新一代光子器件，推动光通信与量子光学发展。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-physicists-optical-lab.html"
+        },
+        {
+          "id": "08",
+          "title": "SpaceX百万卫星计划预警",
+          "body": "专家警告，SpaceX部署百万颗卫星以支撑太空数据中心与全球互联的计划，可能威胁轨道安全与地球环境。海量卫星会加剧碰撞与太空碎片风险，密集发射与再入还会污染大气并干扰天文观测。此事凸显太空商业化与安全环保之间的冲突，或促使国际社会加强对巨型星座规模的监管。",
+          "source": "Hacker News",
+          "source_url": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629"
+        },
+        {
+          "id": "09",
+          "title": "银河系到底有多少黑洞",
+          "body": "天文学家估计银河系可能藏有上亿个黑洞，但迄今只观测到其中极小一部分。绝大多数黑洞不发光、也不与伴星相互作用，因而极难被发现。这项盘点揭示了星系中隐藏质量的规模，有助于理解恒星演化与引力波事件的分布。未来引力波探测与巡天望远镜有望逐步揭开这些隐匿天体的真容。",
+          "source": "Hacker News",
+          "source_url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "镍电极水分解实时观测",
+          "body": "马普学会Fritz Haber研究所团队首次实时观察到镍电极电解水时表面活化层的形成过程，并确认哪些层在析氧时真实存在。该发现揭示了廉价镍基催化剂的真实反应机制，为设计更高效稳定的电解槽提供直接依据。成果有望降低绿氢生产成本，加速清洁能源转型进程。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-nickel-watersplitting-electrodes-layers-real.html"
+        },
+        {
+          "id": "11",
+          "title": "微生物转化生物质制化学品",
+          "body": "科学家成功改造厌氧真菌等微生物群落，将难以降解的植物生物质高效转化为平台化学品，免去了强化学处理与昂贵酶制剂。相较单一菌株，工程化菌群能协同分解复杂原料，为生物制造开辟新范式。该技术有望以可再生生物质替代石油基原料，推动绿色化学品与生物燃料的产业化进程。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html"
+        },
+        {
+          "id": "12",
+          "title": "血液干细胞增殖机制揭秘",
+          "body": "熊本大学团队揭示造血干细胞在扩增同时保持分化能力的分子机制，通过靶向关键代谢酶，在实验室将小鼠造血干细胞扩增约500倍。该成果发表于《自然·通讯》，为干细胞体外扩增与再生医学提供了关键突破。未来有望用于血液疾病治疗与移植，缓解临床供体短缺的难题。",
+          "source": "Phys.org",
+          "source_url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
+        }
+      ]
+    }
+  ]
+}
