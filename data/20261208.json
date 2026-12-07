@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-08",
+  "weekday": "周二",
+  "lunar": "农历十月三十",
+  "cover_quote": "博观而约取，厚积而薄发。—— 苏轼",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "翁荔给RSI热潮降温",
+          "body": "重返OpenAI负责递归自我改进研究的翁荔，在旧金山峰会上直言RSI一词被过度炒作，主张从生产力角度重新定义它，让模型服务于AI研究者本身。她指出AI在数学编程等可验证任务已达超人类水平，但在提出问题与撰写深度报告上仍显吃力，提醒年轻研究者警惕虚假学习感。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17350"
+        },
+        {
+          "id": "02",
+          "title": "英伟达微软OpenAI连智能体",
+          "body": "OpenAI、英伟达、微软与Notion联合发起新倡议，承诺采用可互操作的上下文标准，让不同AI智能体之间共享技能、插件与指令。这标志着AI智能体正从各自为战走向互联互通，有望打通跨平台协作的壁垒，推动智能体生态从封闭走向开放，为复杂任务的自动化协作铺路。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "id": "03",
+          "title": "OpenAI暂停密码学研究",
+          "body": "美国国安局考虑对AI密码学研究实施限制，OpenAI、Anthropic与谷歌已应要求暂停相关研究。两家公司披露，其未公开模型发现部分传统密码技术底层数学存在弱点，并将后量子密码迁移提前至2027年上半年。此举凸显AI对网络安全体系的潜在冲击。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17344"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "摩尔线程交付2万卡GPU",
+          "body": "国产GPU厂商摩尔线程宣布交付2万卡全功能GPU，刷新国内单体交付纪录，这批算力将用于智算中心建设与大模型训练。此举标志着国产GPU在算力基础设施领域的规模化交付能力迈上新台阶，有望缓解高端算力受制于人的局面，为国产AI自主生态注入强心剂。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        },
+        {
+          "id": "05",
+          "title": "国产算力训出回环模型",
+          "body": "国内团队脸谱心智推出全球首个Looped Diffusion JEV模型，结合循环架构与潜空间扩散，不生成文字即可完成决策，单题推理延迟降至30毫秒内，较扩散模型快约三个数量级。该模型全程在国产昇腾算力平台上训练，为国产算力高效利用开辟新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17348"
+        },
+        {
+          "id": "06",
+          "title": "TeamViewer曝严重漏洞",
+          "body": "TeamViewer客户端被曝存在严重漏洞链，编号CVE-2026-125690，CVSS评分高达10分，攻击者可借此在网络中远程执行代码。厂商表示尚未发现被利用迹象，已发布修复版本并实施服务器端防护。该漏洞提醒远程协作软件的供应链安全不容忽视。",
+          "source": "Hacker News",
+          "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "SpaceX与特斯拉终止合并",
+          "body": "马斯克旗下的SpaceX与特斯拉宣布终止业务合并谈判，双方特别委员会因估值等问题未能达成一致而解散，特斯拉盘前股价一度跌超10%。这场历时两个月的合并探索就此画上句号，两家公司将各自独立发展，也让外界对马斯克商业版图的整合预期落空，凸显巨头间估值分歧之难。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+        },
+        {
+          "id": "08",
+          "title": "美国放宽火箭发射监管",
+          "body": "美国交通部拟公布两项FAA规则调整提案，简化商业火箭发射审批流程，并将火箭残骸风险评估范围限定为普通公众。美政府目标是到2035年实现每年1万次联邦许可发射。此举旨在加速商业航天发展，为太空产业扩张扫清监管障碍，助力美国巩固其商业航天领先地位。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        },
+        {
+          "id": "09",
+          "title": "水熊虫火星可存活千年",
+          "body": "国际研究团队发现，被誉为最强生物的水熊虫在休眠状态下，若能避开火星表面的电离辐射与有害矿物，可在火星存活超过一千年。该研究由宾州州立大学领衔，为地外生命的长期存续与火星宜居性评估提供了新证据，也引发天体生物学界关注，为未来火星探测的生命保护提供参考。",
+          "source": "Hacker News",
+          "source_url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "瑞他鲁肽成最强减肥药",
+          "body": "礼来公司公布三期试验结果显示，其三重激动剂减肥药瑞他鲁肽在头对头比较中击败替尔泊肽，肥胖患者在80周内平均减重29%，成为目前最强效的减重药物。这一数据有望进一步改写肥胖症治疗格局，为全球数亿患者带来更有效的用药选择，也为减重药物市场的激烈竞争再添变数。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+        },
+        {
+          "id": "11",
+          "title": "风能太阳能联手降电价",
+          "body": "能源智库Ember分析指出，将风能与太阳能结合可构建廉价可靠的电力系统，全球约四分之三人口居住地区能以低于每兆瓦时100美元的成本满足电力需求。风能在冬季补足太阳能的缺口，凸显互补优势。这一发现推动可再生能源的发展理由从环保转向经济，助推全球能源转型提速。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17347"
+        },
+        {
+          "id": "12",
+          "title": "AI为何仍治不好癌症",
+          "body": "AI接连攻克数学难题引发对治愈疾病的期待，但诺华CEO泼冷水称人类目前仅了解人体约5%。专家指出医学与数学本质不同，药物验证必须依赖多年真实人体试验。AI最现实的贡献或许是将药物研发周期从12年缩短至8年，而非十年内治愈所有疾病，需理性看待AI在医学中的真实边界。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17346"
+        }
+      ]
+    }
+  ]
+}
