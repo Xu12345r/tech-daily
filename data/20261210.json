@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-10",
+  "weekday": "周四",
+  "lunar": "农历十一月初二",
+  "cover_quote": "千里之行，始于足下。—— 老子",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "OpenAI首席科学家警告",
+          "body": "OpenAI首席科学家帕霍茨基警告，不受约束的AI军备竞赛可能催生超越人类且难以控制的系统，呼吁为AI设立明确而有约束力的能力上限。他建议用困惑度等内部指标替代传统基准测试来衡量研发进展，并坦言单方面放缓会让公司陷入被动，凸显全球AI治理的紧迫与两难。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17359"
+        },
+        {
+          "id": "02",
+          "title": "Anthropic盗版书风波",
+          "body": "据媒体报道，Anthropic首席执行官达里奥·阿莫代伊被曝批准用种子下载盗版电子书来训练AI模型，引发新一轮关于训练数据版权与合法性的激烈争论。若指控属实，将冲击大模型公司的数据合规形象，并可能倒逼更严格的训练数据溯源与授权监管，重塑AI时代的版权规则。",
+          "source": "Hacker News",
+          "source_url": "https://news.ycombinator.com/item?id=50826766"
+        },
+        {
+          "id": "03",
+          "title": "国产Kimi比肩Claude",
+          "body": "英国AI安全研究所测试显示，国产模型Kimi K3.1 Pro在网络安全攻防靶场上的表现已比肩Anthropic旗舰模型Claude Mythos 5。这意味着中国前沿大模型与西方顶尖模型的差距进一步收窄，AI安全评测正成为衡量模型能力的新标尺，也加剧了全球大模型竞赛的白热化。",
+          "source": "Hacker News",
+          "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "谷歌量子计算机落地MIT",
+          "body": "谷歌与麻省理工学院达成合作，将首次为外部机构建造并运营一台本地部署的量子计算机，计划明年开工、2028年在MIT量子系统实验室上线。这是谷歌量子计算迈向商业化的重要一步，也为高校提供了专属量子算力，有望加速量子算法与基础科学的突破，标志着量子计算从实验室走向产业应用。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+        },
+        {
+          "id": "05",
+          "title": "亚马逊重启送货机器人",
+          "body": "亚马逊时隔近四年重启送货机器人测试，在得州奥斯汀投放可爬楼梯的四足轮式机器人，设想与人类配送员协同完成更多上门投递。测试阶段由人工监督以确保安全，这标志着电商巨头再次押注机器人末端配送，或重塑物流业的人力结构与最后一公里效率，加快物流自动化商业化落地。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+        },
+        {
+          "id": "06",
+          "title": "柯达重启缩微胶卷",
+          "body": "柯达宣布重新进入缩微胶卷制造领域，推出可保存约五百年的模拟冷存储方案，为图书馆、政府档案机构和企业提供应对数字数据丢失的备份选择。在云计算事故与网络攻击频发的背景下，这项被遗忘的技术重新受宠，凸显长期数据保存中模拟介质不可替代的价值，为海量数据长期保存提供了新选择。",
+          "source": "Hacker News",
+          "source_url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "新格伦爆炸后蓝色起源重建",
+          "body": "蓝色起源的新格伦火箭约六个月前发生美国史上最大规模的火箭爆炸，摧毁了运载火箭与大部分发射台设施。公司随后动员上千名工人重建发射场，近期邀请记者参观焕然一新的基地。这场灾难反而推动蓝色起源加速转型，力图在重型运力市场追赶SpaceX，加速向可重复使用火箭迈进。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+        },
+        {
+          "id": "08",
+          "title": "Claude发现太阳系新天体",
+          "body": "多伦多大学博士生借助Claude，不到5小时便从公开的TESS望远镜数据中自主发现一颗直径约700至900公里的海王星外天体，并获MIT团队独立验证。该天体早在2010年就被拍到却藏身16年，凸显通用AI正降低跨学科科研门槛，让个人也能从海量数据中挖掘天文新发现。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17362"
+        },
+        {
+          "id": "09",
+          "title": "多巴火山仍有喷发燃料",
+          "body": "科学家在《科学》发文，用新的地震成像方法重新估算印度尼西亚多巴火山的岩浆储量。7.4万年前它曾喷发约5300立方公里岩浆、留下全球最大火山湖。研究判断该火山仍有喷发燃料但规模不及以往，为评估超级火山再爆发风险、改进地质灾害预警提供了关键依据。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "斯坦福发现减脂不减肌肽",
+          "body": "斯坦福与哥本哈根大学团队在《细胞》发文，利用AI预测算法从人体蛋白组中鉴定出天然小肽BRP3，它通过独立于GLP-1的神经环路抑制食欲、专减纯脂肪且不流失肌肉，与司美格鲁肽联用减重更佳。团队已创立公司推进转化，为副作用更小的下一代减重药开辟新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17358"
+        },
+        {
+          "id": "11",
+          "title": "中国学者攻克硅胶回收",
+          "body": "德国柏林工业大学博士生徐必平团队在《自然》发文，开发出脱氧氯化新策略，可在80摄氏度温和条件下把废旧硅胶定向解聚回核心单体，实现硅基材料闭环再生。硅胶生产向来高能耗高排放，该成果有望改写有机硅产业的碳足迹，为硅胶循环经济提供底层革新方案，助力减碳目标。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17360"
+        },
+        {
+          "id": "12",
+          "title": "古DNA揭示现代犬种起源",
+          "body": "一项《自然》研究通过分析古代犬类基因组发现，现代犬种的形态直到中世纪才出现，19世纪才被犬业俱乐部正式规范。此前测序的欧洲古犬基因组中仅7个距今不足4000年，导致犬种起源长期成谜。这项研究填补了犬类驯化史的关键空白，也揭示人类审美如何重塑物种演化。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+        }
+      ]
+    }
+  ]
+}
