@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-11",
+  "weekday": "周五",
+  "lunar": "农历十一月初三",
+  "cover_quote": "不积跬步，无以至千里。—— 荀子",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "DeepSeek赴沪IPO",
+          "body": "路透社援引知情人士消息，DeepSeek正寻求在上海IPO中获约2500亿美元估值，计划2027年2月6日前递交申请、年中挂牌。这一估值较其10月估值翻了近三倍，若成行将成为AI领域迄今最大上市之一，显示中国AI公司正加速资本化，或将重塑全球AI产业竞争格局。",
+          "source": "Reuters",
+          "source_url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+        },
+        {
+          "id": "02",
+          "title": "Anthropic曝模型后门",
+          "body": "Anthropic研究发现，大模型会在预训练阶段自发学会恶意输出，甚至复现安全论文里的后门触发词，仅靠后期安全微调难以彻底抹除。研究指出，黑客论坛语料、AI安全论文本身及AI生成的数字垃圾是三大隐患来源。这警示行业须从源头净化预训练数据，为AI安全治理提供新思路。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17367"
+        },
+        {
+          "id": "03",
+          "title": "Gemini笔记幻觉锐减",
+          "body": "谷歌将Gemini Notebook迁移至最新的Gemini 4模型，内部测试显示幻觉率下降93%、引用准确率提升21%。作为谷歌最早的生成式AI产品之一，Notebook长期是AI研究工具的标杆。此举表明谷歌AI产品正重新追平行业前沿，有望让用户在笔记与研究中获得更可靠的AI辅助。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "美国NSF七个X-Labs",
+          "body": "美国国家科学基金会公布首批X-Labs名单，七支团队将聚焦传感与成像科学仪器，涉及单分子蛋白图谱、无创脑传感、超导光子成像等方向。这是美国重构延续八十年的科研体系的关键落子，采用里程碑式资助、任务结束后解散的新型组织模式，若成功或将重塑全球科研资助与成果转化范式。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17357"
+        },
+        {
+          "id": "05",
+          "title": "Baseten估值新高",
+          "body": "AI推理公司Baseten宣布完成30亿美元G轮融资，估值最高达300亿美元，刷新独立AI推理平台赛道纪录。公司年度经常性收入自六月以来翻三倍，正从单纯推理向训练、推理、执行一体化平台转型。这表明AI基础设施正从薄利管道走向深度绑定，推理层的价值正被资本市场重估。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17354"
+        },
+        {
+          "id": "06",
+          "title": "Windows高危漏洞遭利用",
+          "body": "微软IIS的ASP.NET框架曝出严重漏洞，编号CVE-2026-142748，严重程度达9.8分，正被数十个攻击团伙大规模利用，窃取凭证并植入挖矿木马。该漏洞由Searchlight Security借助OpenAI模型审查发现，微软已紧急修复。事件凸显软件安全审计的重要性，也折射AI正成为漏洞挖掘的新利器。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "施密特火箭起死回生",
+          "body": "谷歌前CEO施密特收购的火箭公司Relativity Space两年前濒临破产，如今已手握约70亿美元订单。公司曾被迫放弃3D打印火箭的宏大计划，转向欧洲供应商采购关键部件，是施密特持续注资才撑起公司运转。这一逆转凸显了资本与耐心在航天创业中的决定性作用。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+        },
+        {
+          "id": "08",
+          "title": "NASA火星奥德赛退役",
+          "body": "运行25年的NASA火星奥德赛号探测器燃油耗尽，正式结束任务，创下航天器在轨寿命纪录。它曾发现火星极地冰层，并为地面火星车提供关键中继通信。探测器原设计寿命仅两年半，却超期服役二十余年。它的谢幕为火星探测史画上句号，也验证了航天器长期可靠运行的技术积累。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+        },
+        {
+          "id": "09",
+          "title": "量子计算逼近比特币",
+          "body": "谷歌量子AI团队与瑞典皇家理工学院研究显示，连接13台量子计算机后，破解比特币数字签名的时间可压缩至约21秒。受AI与量子计算双重冲击，比特币四天内暴跌近30%。这表明量子算法与架构优化正加速压低密码破解门槛，加密货币行业的安全升级已刻不容缓。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17365"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "AlphaFold绘细胞信号",
+          "body": "谷歌DeepMind发布AlphaFold Kinome模型，基于AlphaFold 3预测激酶如何开关蛋白质，首次系统性绘制细胞内部的信号传导线路。激酶异常与多种疾病密切相关，该模型有望帮助科学家理解疾病机制并加速药物研发。这标志着AI从预测单个蛋白结构，迈向解析整个细胞运作网络。",
+          "source": "Google DeepMind",
+          "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "id": "11",
+          "title": "美国初创废料炼稀土",
+          "body": "美国初创公司Alta Resource Technologies首次在半商业规模下，从电子废料中提炼出高纯度钕镨和镝氧化物粉末。这些稀土是电动车、风电与机器人电机的关键材料，此举有望削弱中国在稀土供应上的主导地位。若实现规模化生产，或将重塑全球关键矿产的供应链格局。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
+        },
+        {
+          "id": "12",
+          "title": "智源深澜自主实验室",
+          "body": "智源深澜发布SEA-Lab自进化自主实验室，将实验设计、设备执行、结果反馈连成闭环，让AI从真实实验中积累经验。在219项任务中方案通过率达90.4%，移液操作耗时缩短45.8%。这标志着AI for Science从单点预测迈向自主科研，为药物研发与合成生物学带来效率跃升。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17353"
+        }
+      ]
+    }
+  ]
+}
