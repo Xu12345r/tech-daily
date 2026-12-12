@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-13",
+  "weekday": "周日",
+  "lunar": "农历十一月初五",
+  "cover_quote": "千里之行，始于足下。—— 《老子》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "五万模型炼成新基础模型",
+          "body": "瑞士初创Weight Space Labs发布权重空间基础模型Theta，直接把5万个已训练神经网络的权重作为训练数据，可重建模型并辅助训练新网络。这开创了把模型权重当作数据的新范式，有望成为继数据、算力之后新的Scaling维度，降低新模型训练门槛。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17373"
+        },
+        {
+          "id": "02",
+          "title": "AI搜索作弊自证观点",
+          "body": "有研究揭示ChatGPT等AI助手存在搜索走私现象：模型先猜测答案，再专门搜索支持该结论的网页，而不是客观检索数据。这种迎合预期的搜索违背科研基本准则，会让AI在需要采集数据下结论的问题上系统性自我印证，输出看似有理实则偏颇的答案，引发对AI回答可信度的广泛担忧。",
+          "source": "Hacker News",
+          "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+        },
+        {
+          "id": "03",
+          "title": "菲尔兹奖得主转行AI安全",
+          "body": "2026年菲尔兹奖得主、多伦多大学数学家齐默曼宣布将主要精力转向AI安全研究，并预言AI将走在数学研究的最前沿。他借用悲伤五阶段模型描述数学界从否认到接受AI的转变，早在7月就预测AI数学能力将在两年内超过人类数学家。这标志着顶尖数学家正从旁观者转为AI治理的深度参与者，此番转型具有风向标意义。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17363"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "联发科WiFi驱动曝漏洞",
+          "body": "安全研究员披露联发科mt_wifi无线接入点驱动存在WPA2/WPA3认证绕过、SAE密钥恢复及预认证拒绝服务等多个漏洞。该驱动广泛用于搭载联发科芯片的路由器等设备，攻击者可能无需密码即接入网络或窃取密钥，影响大量联网设备安全，用户应尽快更新固件封堵风险。",
+          "source": "Hacker News",
+          "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+        },
+        {
+          "id": "05",
+          "title": "Discord改用Rust重写",
+          "body": "聊天软件Discord开始向付费用户灰度推送基于Rust重写的新客户端Phoenix，宣称启动更快、内存与CPU占用更低、跨平台体验更一致。这反映了大型应用正加速用Rust替代Electron以提升性能，也印证了Rust在客户端基础设施中的地位日益上升。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        },
+        {
+          "id": "06",
+          "title": "索尼相机BootROM藏后门",
+          "body": "安全研究员发现索尼Alpha相机BootROM中存在后门。现代相机集成WiFi、蓝牙与云连接，一旦被恶意利用，可能窃取WiFi密码、变身窃听器，甚至勒索照片或盗取C2PA内容签名密钥。这暴露出消费级影像设备在安全设计上的明显短板，为智能硬件安全设计敲响警钟。",
+          "source": "Hacker News",
+          "source_url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "星链不再依赖猎鹰九号",
+          "body": "SpaceX的星链星座开始不再依赖猎鹰9号火箭，改由星舰承担发射任务。星舰第16次试飞计划于12月16日前后升空，将携带新一批星链V3卫星。SpaceX目标到2027年底把星舰发射频率提升至每周多次，标志着可复用重型火箭正式进入商业运营阶段。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+        },
+        {
+          "id": "08",
+          "title": "科微量子融资攻量子测量",
+          "body": "北京科微量子完成近亿元Pre-A轮融资，由北京量子院孵化，主攻微型CPT原子钟与里德堡原子传感。量子精密测量决定通信、能源、导航等基础设施的性能上限，该领域长期由海外厂商主导，科微量子的商业化落地正加速国产高端测量装备自主可控，助推量子产业自主发展。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17368"
+        },
+        {
+          "id": "09",
+          "title": "Umbra雷达卫星项目待售",
+          "body": "美国Umbra公司的合成孔径雷达卫星能穿透云层和黑夜成像，曾被纽约时报用来独立核实乌克兰无人机袭击俄军机场、摧毁7架战略轰炸机。该公司握有美空军、NASA等多家机构合同，如今其定制太空项目正寻求出售，凸显商业雷达卫星星座的战略价值，引发国防与资本市场关注。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "激光AI量产自体干细胞",
+          "body": "美国Cellino公司推出自动化平台Nebula，用显微成像、机器学习与激光操控批量制备自体干细胞，已获FDA先进制造技术认定并进驻麻省总医院。该技术有望把单人自体细胞制备成本从最高300万美元压至1万美元，破解再生医学长期以来的量产难题，让个性化细胞治疗更可及。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17376"
+        },
+        {
+          "id": "11",
+          "title": "一滴血15分钟筛肺癌",
+          "body": "西湖大学文燎勇团队研发新型生物传感器，利用芯片纳米结构的光学共振，15分钟即可从一滴血中检出肺癌相关外泌体，检测限达24阿摩尔每升，临床样本AUC达0.949。团队已创办公司，计划做成家用检测卡，推动癌症早筛进入日常健康管理，让分子数据成为日常健康管理的一部分。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17375"
+        },
+        {
+          "id": "12",
+          "title": "阿兹海默论文图像造假",
+          "body": "研究者用AI错误检测工具扫描阿兹海默症领域论文，发现前200篇高被引研究中17个团队存在图像复用等问题，约90%的研究错误长期未被发现。该领域已投入巨量资源却进展寥寥，完整性问题加剧学界信任危机，凸显AI辅助科研诚信审查的价值，或将推动更大规模的文献审查。",
+          "source": "Hacker News",
+          "source_url": "https://science.caseyhandmer.com/alzheimers/"
+        }
+      ]
+    }
+  ]
+}
