@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-14",
+  "weekday": "周一",
+  "lunar": "农历十一月初六",
+  "cover_quote": "博观而约取，厚积而薄发。—— 苏轼",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "OpenAI发12篇数学论文",
+          "body": "OpenAI公布12篇数学论文，称在黎曼猜想、abc猜想等多个数论重大难题上取得新进展。约一个月前，Anthropic数学家Levent Alpöge已借助Claude完成黎曼猜想证明，如今OpenAI也公布了自己的证明方法，两大AI实验室在数学前沿展开竞赛。这标志着AI正从计算工具升级为数学发现引擎，或将重塑数学研究的范式。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17377"
+        },
+        {
+          "id": "02",
+          "title": "哈萨比斯对话MIT校长",
+          "body": "DeepMind创始人哈萨比斯卸任掌门后，在与MIT校长的对话中首次回应转向「虚拟细胞」项目的缘由，并断言AI正带来科学发现的黄金时代。他认为AI走出实验室的速度远超预期，将加速药物研发与材料发现等领域的突破。这位从围棋、蛋白质折叠一路走来的AI科学家，其轨迹折射出AI科研范式的持续跃迁。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17366"
+        },
+        {
+          "id": "03",
+          "title": "AI推理耗水量暴降",
+          "body": "OpenAI联合谷歌云、微软Azure与CoreWeave发布AI推理水耗研究报告，单次请求现场耗水量中位数仅0.002毫升，一瓶500毫升水可处理约25万次请求，较2024年写一封邮件耗一瓶水的估算下降数个量级。报告还披露平均值达中位数485倍，揭示任务复杂度与冷却技术差异巨大。非蒸发式冷却等技术的普及，正让AI算力更绿色。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17379"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "机器人下个十年重交互",
+          "body": "六位机器人学者在《Science Robotics》发表观点文章，将过去十年定义为机器人「行动的十年」，并预言下一个十年的核心是「交互」。当前机器人技能隐含在神经网络权重中，难以解释、纠正和复用，也无法把经验传给其他机体。作者提出引导、探查、改进、迁移四类交互，认为机器人既要会做，也要能「教授」和「被教授」。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17374"
+        },
+        {
+          "id": "05",
+          "title": "AI破解HDCP加密",
+          "body": "研究人员披露，AI智能体成功破解了HDMI接口的HDCP内容保护加密，利用的是从303款显示器型号中提取的私钥。HDCP是保护蓝光、流媒体等高清视频不被盗录的核心加密方案，此次被破解意味着家庭影音与游戏主机的数字版权防线出现重大漏洞，也让DRM这类内容保护技术的安全性再度受到质疑。",
+          "source": "Hacker News",
+          "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        },
+        {
+          "id": "06",
+          "title": "苹果M5芯片发布在即",
+          "body": "Linux社区Gravity Linux宣布已完成苹果M5芯片的逆向工程，M5 MacBook Air的Alpha支持即将上线，同时为M4系列Mac带来Vulkan 1.4游戏支持与外接显示器等能力。这从侧面印证苹果新一代自研芯片M5发布在即，将延续Apple Silicon在能效与性能上的领先。开源社区对苹果硬件的支持也正加速走向成熟。",
+          "source": "Hacker News",
+          "source_url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "最大物体逼近量子态",
+          "body": "麻省理工科学家将一件通常遵循经典物理规律的较大物体推入近量子态，首次在宏观尺度上实现量子「挤压」。该技术可让研究者检验量子物体是否受引力影响等根本性问题，探索经典世界与量子世界的边界。这项突破为理解量子引力、发展宏观量子技术开辟了新的实验路径，具有重要的基础科学意义。",
+          "source": "MIT News",
+          "source_url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+        },
+        {
+          "id": "08",
+          "title": "特朗普批准太空数据中心",
+          "body": "据报道，特朗普批准了一项在太空建设百万个数据中心的计划，专家警告该项目将带来「巨大的成本」并称其鲁莽。在AI算力爆发与地面数据中心电力、冷却瓶颈日益突出的背景下，把数据中心搬上轨道成为新设想，但其经济性与可行性仍存疑。这一计划让太空基础设施的扩张再次进入公众视野。",
+          "source": "The Guardian",
+          "source_url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say"
+        },
+        {
+          "id": "09",
+          "title": "人工重力防太空骨流失",
+          "body": "一项发表在《自然》子刊的研究在小鼠身上检验了人工重力对太空诱发的骨骼退化的影响。宇航员在失重环境下骨质会加速流失，人工重力被视为长期深空任务的关键对策。研究为评估离心式人工重力能否抵消微重力导致的骨质疏松提供了新证据，对未来火星任务中宇航员的健康防护具有重要参考价值。",
+          "source": "Nature",
+          "source_url": "https://www.nature.com/articles/s41526-026-00670-5"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "厄尔尼诺可诱发疾病",
+          "body": "一项研究揭示厄尔尼诺等气候现象可诱发疾病暴发，科学家正探索能否用监测预警提前拦截疫情。海洋温度异常会改变降雨与气温，进而影响蚊媒等疾病传播者的活动范围与繁殖周期。将气候预报与流行病学监测相结合，有望提前数周乃至数月预警登革热、疟疾等疾病，为公共卫生决策赢得宝贵时间。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+        },
+        {
+          "id": "11",
+          "title": "降温面料助少开空调",
+          "body": "沙特阿卜杜拉国王科技大学研发新型织物，能在极端高温下将皮肤温度降低最高12摄氏度。该面料利用辐射冷却原理把人体热量以红外形式散发出去，从而减少对空调的依赖。这一材料若大规模应用，有望降低建筑制冷能耗，为全球变暖背景下的城市降温与节能提供新思路，兼具舒适与低碳价值。",
+          "source": "Hacker News",
+          "source_url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+        },
+        {
+          "id": "12",
+          "title": "医疗CEO薪酬引争议",
+          "body": "报告显示，在美国民众被医疗账单压垮之际，医疗保健企业CEO去年合计拿走43亿美元薪酬，人均约1700万美元、同比上涨19%。这一数字与患者沉重的负担形成强烈反差，再度点燃对美国医疗体系高成本低效率的批评。行业薪酬结构失衡，被视为美国医疗费用持续高企、改革屡屡受阻的一个缩影。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+        }
+      ]
+    }
+  ]
+}
