@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-18",
+  "weekday": "周五",
+  "lunar": "农历十一月初十",
+  "cover_quote": "苟日新，日日新，又日新。——《礼记》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "Astra再扩通用模型领地",
+          "body": "OpenAI发布旗舰模型GPT-6.3 Astra，首次将原生音频理解引入推理模型，声音可与文字图像一样编码参与推理。游戏科学冯骥仅凭一条指令，让Astra独立编写代码完成动画短片，长视频问答成本降至二十分之一。多模态与编程能力融合，正推动AI从虚拟创作迈向操控机械臂等具身智能场景。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17399"
+        },
+        {
+          "id": "02",
+          "title": "Mistral发布两款新模型",
+          "body": "法国AI公司Mistral发布新一代Mistral 5系列，推出Nano与Flash两款模型，分别面向端侧轻量部署与低延迟高频调用场景。作为欧洲开源权重阵营的代表，其以更低推理成本逼近闭源领先者，进一步印证了开源模型凭借性价比加速渗透企业市场的趋势。",
+          "source": "Mistral",
+          "source_url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "id": "03",
+          "title": "OpenAI推迟智能音箱发布",
+          "body": "据The Information报道，OpenAI已将智能音箱发布推迟至明年3、4月，知情人士称与供应链复杂性有关。该设备此前被曝形似甜甜圈、售价或超300美元，定位为类似ChatGPT语音模式的硬件载体。这一调整凸显AI公司从模型创新迈向消费级硬件量产时，仍需跨越制造环节的现实障碍。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "加州破获英伟达芯片大案",
+          "body": "加州警方宣布追回一批价值约2亿美元的英伟达芯片，这是迄今最大规模的芯片盗窃案之一，两名嫌疑人已被控盗窃重罪。近年高速公路劫匪日益瞄准运载数据中心设备的重型卡车，凸显AI算力硬件在供应链上的高价值与安全漏洞。芯片短缺背景下，这类案件正倒逼物流安保体系升级。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+        },
+        {
+          "id": "05",
+          "title": "微软用Rust重写Xbox应用",
+          "body": "微软面向Xbox Insider推出用Rust语言重写的PC应用，首次加载时间最多提升60%，内存占用最多降低70%。这是微软继11月承诺打造更快更简洁Xbox体验后的落地动作，也标志着Rust凭借内存安全与性能优势，正从系统底层加速渗透到消费级桌面软件。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+        },
+        {
+          "id": "06",
+          "title": "1Password自动填充泄密",
+          "body": "安全研究人员披露，密码管理器1Password的自动填充功能存在漏洞，可能在用户登录时泄露姓名、邮箱及部分银行卡号。该漏洞触及密码管理器与网页表单交互的核心机制，直接威胁数百万用户的账户安全。事件再次提醒，追求便利的自动填充功能，也可能成为敏感信息外泄的薄弱环节。",
+          "source": "Hacker News",
+          "source_url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "近冰点高温超导获证实",
+          "body": "德国马普化学研究所团队开发新技术，在镧钪氢化物中实现了接近0摄氏度的可靠超导转变温度，为高压氢化物高温超导提供了可重复的实验证据。这一结果向常温超导目标再进一步，尽管仍需极高压条件，但为理解超导机理以及未来无损耗输电、磁悬浮等应用奠定了重要基础。",
+          "source": "Hacker News",
+          "source_url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+        },
+        {
+          "id": "08",
+          "title": "欧空局批准载人航天资金",
+          "body": "欧洲航天局23个成员国在罗马批准将约1亿欧元用于载人飞船概念研究和技术开发，目标是十年内实现自主载人进入近地轨道。这是欧洲建立首个独立载人航天计划的关键一步，尽管仅覆盖所需资金的约1%，但它标志着欧洲决心摆脱对美俄载人能力的长期依赖，也为欧洲航天工业注入新的发展动能。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+        },
+        {
+          "id": "09",
+          "title": "港中文创业做量子软件",
+          "body": "香港中文大学助理教授梁之鼎创立通源量智，专注量子基础软件，通过软硬协同设计打通超导、中性原子、光量子等异构硬件壁垒。其编译器可感知原子丢失并动态重调度，脉冲级控制将部分门操作开销压缩近四分之三。团队还发起量子开源社区量立方，推动量子计算从实验室迈向工程化。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17398"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "Moderna癌症疫苗再突破",
+          "body": "Moderna与默沙东联合宣布，个性化mRNA癌症疫苗intismeran联合Keytruda在膀胱癌II期试验中达到疗效门槛，股价一度涨超40%。这是继黑色素瘤III期成功后第二个癌种传来积极信号，其一人一苗机制通过筛选最多34个新抗原定制疫苗，正推动癌症治疗向个体化精准方向加速演进。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17402"
+        },
+        {
+          "id": "11",
+          "title": "血脑屏障放行92种蛋白",
+          "body": "格莱斯顿研究所与加州大学旧金山分校团队在Cell发表两项研究，发现健康血脑屏障每天会主动放行92种外周蛋白进入大脑，而阿尔茨海默病模型小鼠的屏障反而过度挑剔，将必需蛋白ApoA1拦在门外。恢复ApoA1入脑后小鼠记忆改善，这一发现有望为脑病药物递送开辟全新通道。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17400"
+        },
+        {
+          "id": "12",
+          "title": "活体脑植入体治帕金森",
+          "body": "脑机接口公司Science Corp正研发一种生物混合神经接口，将改造的活体脑细胞与电子植入体结合，在需要时精准释放多巴胺，以治疗帕金森病。公司CEO Max Hodak曾是Neuralink联合创始人，公司已融资超9亿美元。若成功，这种活体植入体有望弥补现有药物和电刺激疗法的不足。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+        }
+      ]
+    }
+  ]
+}
