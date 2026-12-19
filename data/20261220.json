@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-20",
+  "weekday": "周日",
+  "lunar": "农历十一月十二",
+  "cover_quote": "路漫漫其修远兮，吾将上下而求索。—— 屈原",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "Anthropic开源编程语言",
+          "body": "Anthropic开源新编程语言Rattle，采用依赖类型并配套证明助手AnTT与x86可执行模型，让AI边写代码边生成数学证明、由确定性检查器自动验收。团队已跑通可自举的编译后端，zlib解压速度达1880MiB每秒。这有望把软件验收从人读代码变为机器按数学规则核验，重塑AI主导的底层开发范式。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17411"
+        },
+        {
+          "id": "02",
+          "title": "AI统一模拟万物运动",
+          "body": "MIT博士后郭明皓团队提出WorldParticle框架，把水流、布料、蛋白质等六类物理系统统一表示为拉格朗日粒子，用同一套Transformer架构预测下一帧运动，训练方式与GPT预测下一token相似。这为跨领域统一物理模拟提供了共同接口，有望推动科学计算与工程设计迈向通用世界模型。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17408"
+        },
+        {
+          "id": "03",
+          "title": "Anthropic收紧科研护栏",
+          "body": "Anthropic宣布扩大对AI科研的安全护栏，用户报告其Opus 5.5模型拒绝处理与生物学相关的代码任务，叠加此前限制措施在学界引发科学自由担忧，社区推出MIT与NO CLAUDE许可证加以反制。这凸显AI安全治理与开放科研之间的张力，成为行业最激烈的争议焦点。",
+          "source": "Hacker News",
+          "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "台积电建2nm德州厂",
+          "body": "台积电确认在美国得克萨斯州投资226亿美元新建2纳米晶圆厂，进一步扩大了其美国先进制程产能。这是该公司迄今最大规模的在美扩产项目之一，预计将强化美国本土尖端芯片制造能力。此举加剧全球先进制程博弈，也为AI与高性能计算芯片供应链重构埋下变数。",
+          "source": "Reuters",
+          "source_url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/"
+        },
+        {
+          "id": "05",
+          "title": "人形机器人打乒乓球",
+          "body": "一款人形机器人依靠机载摄像头实时追踪高速飞行的乒乓球并完成击球，被IEEE Spectrum评价为对人形机器人的真实世界测试。应对快速小球要求毫秒级感知与灵巧运动控制，远超静态任务难度。这标志人形机器人正从受控环境迈向动态真实场景，为通用服务机器人铺平道路。",
+          "source": "IEEE Spectrum",
+          "source_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+        },
+        {
+          "id": "06",
+          "title": "神经形态芯片免矩阵乘法",
+          "body": "《自然·计算科学》发表研究，提出一种完全消除矩阵乘法的语言建模方法，参数量可扩展到27亿，在神经形态硬件上部署时可降低显存占用与单token能耗。矩阵乘法是大模型算力与能耗的主要来源，此举为在低功耗芯片上运行大模型提供新路径，有望推动边缘AI与绿色算力发展。",
+          "source": "Nature",
+          "source_url": "https://www.nature.com/articles/s43588-026-01089-4"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "星河动力可复用火箭首测",
+          "body": "中国民营航天公司星河动力在酒泉完成首次可复用火箭测试，试验箭不到三分钟爬升至5000米后自由下落，发动机二次点火并精准着陆。这验证了垂直起降与回收关键技术，标志着中国商业航天在可重复使用运载火箭上迈出实质性一步，有望大幅降低进入太空的成本。",
+          "source": "Hacker News",
+          "source_url": "https://www.china-in-space.com/p/galactic-energy-nails-first-reusable"
+        },
+        {
+          "id": "08",
+          "title": "中国聚变创世界纪录",
+          "body": "中国聚变公司能量奇点宣布，其HH70托卡马克实现超热等离子体持续运行19835秒，约5.5小时，打破日本TRIAM-1M于2003年创下的18974秒纪录。长时稳态运行是聚变发电走向实用的关键门槛。这一突破表明中国在可控核聚变赛道上加速领跑，为未来清洁能源带来新希望。",
+          "source": "Live Science",
+          "source_url": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours"
+        },
+        {
+          "id": "09",
+          "title": "SpaceX限流乌克兰被查",
+          "body": "美国五位众议员提出《乌克兰卫星通信问责法案》，拟对在乌克兰战争期间限制其政府或军方卫星服务的企业，切断联邦资金、NASA支持及FAA、FCC许可，并设独立委员会调查责任方。此举剑指SpaceX旗下星链，凸显商业卫星公司在战事中的地缘政治角色与问责难题。",
+          "source": "Hacker News",
+          "source_url": "https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "AI培养心脏肝脏组织",
+          "body": "初创公司Polyphron完成8200万美元A轮融资，累计融资超1亿美元。公司由前Gemini核心研究员Vinh Tran联合创立，批量培养不同供体的心脏和肝脏组织，为训练模拟人体生理反应的AI模型提供数据，目标是开展虚拟临床试验。其多智能体AI已自主设计组织工程方案，新供体实验工作量减少91%。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17410"
+        },
+        {
+          "id": "11",
+          "title": "MIT哈佛建生物基础模型",
+          "body": "博德研究所联合MIT与哈佛成立国际联盟，开发数十亿参数的空间生物学基础模型SCOUT，旨在对组织进行因果推断、在计算机中模拟人体组织变化。黄仁勋夫妇基金会捐赠超400万小时GPU算力，施密特中心提供资金。该模型有望让医生从常规病理切片中推断病因、预测治疗反应。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17409"
+        },
+        {
+          "id": "12",
+          "title": "清华AI重构材料研发",
+          "body": "清华博士杨松瑜创立的绿洲纪元押注AI for Reaction，开发跨尺度化学反应基础模型，把AI能力从预测材料性质延伸到反应路径设计与工艺放大。其ReactAI模型在100种反应组合测试中准确率达92%，苏州AI科学工厂每天可跑上千轮实验。公司2026年订单已近3000万元，正向光刻胶等高端材料拓展。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17404"
+        }
+      ]
+    }
+  ]
+}
