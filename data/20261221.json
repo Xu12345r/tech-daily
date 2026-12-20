@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-21",
+  "weekday": "周一",
+  "lunar": "农历十一月十三",
+  "cover_quote": "不积跬步，无以至千里。——荀子",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "OpenAI证BSD猜想",
+          "body": "OpenAI CEO奥特曼12月20日发布896页论文，宣称证明有理数域上所有椭圆曲线的BSD秩猜想，这是七大千禧年难题之一。近三个月内，AI已相继攻克纳维-斯托克斯方程、黎曼猜想等难题，若均获认可，千禧年难题将仅剩三道。此举标志AI从辅助证明迈向自主攻克数学前沿，重塑基础科学的攻关范式。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17413"
+        },
+        {
+          "id": "02",
+          "title": "AI加速10倍预言",
+          "body": "硅谷投资人埃拉德·吉尔发表《2027年AI将加速10倍》长文，两天浏览量超3500万，马斯克表示认同，李飞飞呼吁教育工作者必读。他认为AI能力指数级增长，而认知与应用呈线性，形成理解与应用两道鸿沟，99%、1%与0.0001%人群生活在不同时间线上。他预测生物学、物理、材料等领域明年将迎来转折点。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17412"
+        },
+        {
+          "id": "03",
+          "title": "苹果CEO谈AI理念",
+          "body": "苹果新任CEO约翰·特努斯在伦敦接受专访时表示，苹果将坚持以人为中心的AI理念，把AI视为扩展人类创造力的工具而非替代者。他举例称，摄影师、设计师等创作者正借助AI掌握新技能，作品与设计仍是核心。这一表态勾勒出苹果在AI竞赛中区别于激进派对手的差异化路线。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "铠侠收购东芝SSD厂",
+          "body": "日本存储大厂铠侠宣布收购东芝位于菲律宾的SSD组装厂，以扩大面向AI服务器的闪存产能。随着AI训练与推理对高速存储需求激增，NAND闪存市场持续升温，铠侠此举旨在整合产业链、缩短供货周期。这反映出全球存储厂商正加速押注AI算力浪潮带来的存储红利。",
+          "source": "Hacker News",
+          "source_url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+        },
+        {
+          "id": "05",
+          "title": "178家官网遭供应链攻击",
+          "body": "国家安全部披露，攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰、Zoom、宜家等178家机构的官网注入恶意代码，窃取银行卡号与登录凭证。这些网站服务器并未被攻破，恶意脚本却经第三方服务进入用户浏览器。事件再次为数字时代的软件供应链安全敲响警钟。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        },
+        {
+          "id": "06",
+          "title": "下一代蓝牙支持视频流",
+          "body": "蓝牙技术联盟披露，下一代蓝牙标准将新增视频流传输能力，为AR眼镜、车载显示与可穿戴设备提供低时延高清影像通道。这意味着蓝牙从音频与数据传输进一步延伸至视频领域，有望催生更轻量、更低功耗的显示设备，并减少对Wi-Fi等高功耗无线方案的依赖，有望重塑短距无线互联格局。",
+          "source": "Hacker News",
+          "source_url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "中国团队证实胶球存在",
+          "body": "中科院高能所牵头的北京谱仪III国际合作组证实，X(2370)粒子的主要成分为胶球，这是由胶子构成、仅由力形成的新物质形态，物理学家已寻找近半个世纪。黄燕萍从2009年发现信号到2026年确认，历时17年，为量子色动力学提供决定性检验。她也因此入选《自然》年度十大人物。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17414"
+        },
+        {
+          "id": "08",
+          "title": "自然年度科学发现",
+          "body": "《自然》发布年度科学回顾，从全年「新闻与观点」栏目文章中每月精选一项代表性研究，涵盖核钟首次走时、破解350年鸟类视觉之谜、AI乒乓机器人击败高手等12项成果。其中三分之一与森林、海洋和气候变化相关。这批发现显示AI、精密测量与生物制造正推动酝酿数十年的科学构想走向现实。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17415"
+        },
+        {
+          "id": "09",
+          "title": "全球月均温首破2度",
+          "body": "2026年11月，全球平均地表气温首次较工业化前高出2摄氏度以上，创现代记录以来单月最暖纪录。这一阈值虽看似微小，却意味着极端高温、风暴与海平面上升正加速显现。科学家警告，跨越2摄氏度关口凸显了减排的紧迫性，也促使各国重新审视气候承诺与适应策略。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "二氧化碳秒变可回收塑料",
+          "body": "日本理化学研究所相田卓三团队在《科学》发表成果，可在室温、无催化剂条件下，于数秒内把空气中的二氧化碳直接转化为塑料。这种超分子塑料由可逆盐桥连接，废弃时简单处理即可把捕获的碳固化为石灰石。该技术为塑料减碳与碳捕集提供了全新路径，助推碳中和目标落地。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        },
+        {
+          "id": "11",
+          "title": "蓝莓增脑血流助认知",
+          "body": "美国堪萨斯大学医学中心的研究显示，食用蓝莓可显著提升大脑中与认知功能相关区域的血流量，提示蓝莓富含的花青素等黄酮类物质或能改善脑部供血。这一发现为通过日常饮食干预延缓认知衰退提供了新证据，也凸显天然食品在脑健康领域的潜在应用价值，为脑健康膳食干预开辟方向。",
+          "source": "Hacker News",
+          "source_url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-blood-flow.html"
+        },
+        {
+          "id": "12",
+          "title": "特朗普放松甲烷规则",
+          "body": "特朗普政府计划出台远低于拜登时期的油气行业甲烷排放标准。甲烷是天然气主要成分，也是强效温室气体，美国十年来始终未能形成稳定的甲烷政策，目前联邦层面基本处于无监管状态。分析认为，松绑将加剧全球变暖，也可能削弱美国在国际气候谈判中的可信度，此举引发环保界广泛担忧。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+        }
+      ]
+    }
+  ]
+}
