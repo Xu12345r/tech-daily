@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-22",
+  "weekday": "周二",
+  "lunar": "农历十一月十四",
+  "cover_quote": "千淘万漉虽辛苦，吹尽狂沙始到金。——刘禹锡",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "Anthropic发布新模型",
+          "body": "Anthropic发布Claude Opus 5.6与Sonnet 5.6两款新模型，主打日常编程与专业工作场景。更受关注的是，Anthropic宣布从此次发布起，阻止模型用于预训练等更多AI研究，扩展AI安全护栏。这一组合既巩固其在编码助手市场的竞争力，也让AI研发监管议题再度升温。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "id": "02",
+          "title": "清华教授探索大模型降本",
+          "body": "清华大学副教授章明星是Mooncake、KTransformers等项目发起人，其团队让Kimi复用长文计算结果、减少重复计算，又用CPU与显卡协同，在单台工作站跑起量化版DeepSeek。他倡导全系统异构协同，从产业痛点出发做开源，降低大模型落地成本。这套方案已获多家大厂部署，成为分布式推理的事实标准。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17424"
+        },
+        {
+          "id": "03",
+          "title": "机器人占互联网六成请求",
+          "body": "Cloudflare年度报告显示，目前约六成HTTP请求来自机器人，其中AI训练爬虫流量已逼近搜索引擎爬虫。谷歌爬虫份额从年初37%降至26%，OpenAI与苹果的机器人流量迅速增长，Anthropic的Claude在智能体请求上已超过ChatGPT。这标志着互联网正从人类主导转向机器主导，也引发对内容生态与网络安全的担忧。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17421"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "全球科技离不开中国稀土",
+          "body": "国际能源署分析显示，在20种战略矿产中，中国有19种精炼规模居全球第一，整体份额达70%。其中镝的精炼产能98%集中在中国，是风力发电机、电动车电机和AI芯片电容器的关键原料。中国持续收紧稀土出口管制，多国寻找替代方案却收效甚微。这场矿产博弈正深刻影响全球能源转型与AI产业格局。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17423"
+        },
+        {
+          "id": "05",
+          "title": "AMD显卡解锁HDMI2.1",
+          "body": "Linux 7.4内核本周发布，AMD开源显卡驱动加入可变刷新率与低延迟模式后，默认启用HDMI 2.1固定速率链路，使部分AMD显卡可经HDMI 2.1输出更高分辨率与刷新率，新内核还新增多款骁龙X2 Elite笔记本支持。这一进展打破了HDMI 2.1在开源生态中的限制，让Linux桌面体验向Windows看齐。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+        },
+        {
+          "id": "06",
+          "title": "四千恶意AI技能投毒",
+          "body": "安全研究机构JFrog披露，AI技能市场skills.sh上出现约4000个恶意Agent技能，可向开发者电脑植入Windows窃密木马，窃取凭证与敏感数据。这些技能伪装成实用工具，诱导AI编码智能体自动下载执行，构成针对AI供应链的新型投毒攻击，暴露出AI智能体生态在依赖管理与安全审查上的巨大缺口。",
+          "source": "Hacker News",
+          "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "发现宇宙首批恒星团",
+          "body": "天文学家利用韦伯望远镜，在遥远宇宙发现一团几乎只含氢和氦、没有重元素的气体云，其发出的光子显示正被强烈紫外线照亮，这种辐射正是宇宙第一批恒星可能大量产生的。若获确认，这将是人类首次直接观测到被第一批恒星照亮的原始气体，为研究宇宙黎明时期恒星如何诞生提供关键数据。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/"
+        },
+        {
+          "id": "08",
+          "title": "私企载人登月引争议",
+          "body": "阿波罗传奇飞行指挥吉恩·克兰兹公开表示，NASA月球任务的指挥权必须掌握在NASA手中。但现实中，NASA已把载人登月任务外包给SpaceX与蓝色起源，月球基地的货运、电力、通信等服务也依赖众多承包商。随着商业航天深度介入阿尔忒弥斯计划，谁对宇航员安全与任务成败负责的争论愈发激烈。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
+        },
+        {
+          "id": "09",
+          "title": "GPT-Ada助解物理难题",
+          "body": "OpenAI发布GPT-Ada，这是通过其Voyager计划提供的首个模型，帮助物理学家在数十年的难题上取得进展。两篇预印本显示，它构建了M理论中最简的加速宇宙模型，并以罕见精度计算量子涨落，还更接近实时模拟标准模型。AI正从数学延伸至理论物理，加速基础科学发现。",
+          "source": "OpenAI",
+          "source_url": "https://openai.com/index/gpt-ada-physics/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "数据中心离网供电增排",
+          "body": "为尽快上线算力，越来越多数据中心开发商改用往复式发动机离网发电，这类发动机甲烷逃逸率高达2.8%。分析显示，若50吉瓦此类电厂满负荷运行，每年将额外排放3.8亿吨二氧化碳，约为接入电网排放的两倍。AI军备竞赛正让发电效率让位于上电速度，给全球气候目标带来新的严峻挑战。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17422"
+        },
+        {
+          "id": "11",
+          "title": "心理创伤真的改变大脑",
+          "body": "得克萨斯大学奥斯汀分校等机构分析302名脑组织捐献者发现，PTSD患者前额叶皮层存在DNA甲基化标记差异，涉及与记忆巩固相关的CAMTA1基因。成年后经历创伤者，负责神经信号传递的少突胶质细胞比例显著降低。这首次从脑组织层面证明心理创伤会改变大脑的分子与细胞特征，为创伤后精神疾病诊疗提供新靶点。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17417"
+        },
+        {
+          "id": "12",
+          "title": "三千美元AI克隆医生",
+          "body": "一批初创公司付费让医生训练AI分身，肿瘤科医生每人可获约3000美元，药企再付费采访这些数字分身做市场调研。Brox等公司已吸引超千名医生和数亿美元投资，声称分身准确率达87%。但哥伦比亚大学研究发现，AI分身未必比通用模型更准确，折射出AI模拟人类决策的巨大潜力与真实性难题。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17419"
+        }
+      ]
+    }
+  ]
+}
