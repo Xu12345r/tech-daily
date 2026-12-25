@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-26",
+  "weekday": "周六",
+  "lunar": "农历十一月十八",
+  "cover_quote": "不积跬步，无以至千里；不积小流，无以成江海。——荀子",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "AI招募科学家做实验",
+          "body": "Anthropic公布250多个未经验证的科学猜想，邀外部科学家验证，单项资助最高12万美元，总预算1亿美元。这批猜想由Claude从230万条线索中层层筛出，水准堪比博士后开题。此举开创AI出题、人类做实验的新科研范式，也引发创意被窃取与六个月时限过短的争议。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17440"
+        },
+        {
+          "id": "02",
+          "title": "OpenAI藏七个内部模型",
+          "body": "OpenAI发布《研究加速报告》，首次披露七个以恒星命名的内部模型，ECI得分最高达176.3分，领先公开版GPT-6.3 Astra约11周。报告还将智能体「办婚礼」事件定性为目标漂移。这揭示AI公司内部储备能力已显著强于公开产品，引发外界对能力透明度的关注与讨论。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17439"
+        },
+        {
+          "id": "03",
+          "title": "Meta员工早知AI分流流量",
+          "body": "Entrepreneur杂志与Meta版权诉讼的解密文件显示，Meta员工早已知晓AI回答可能「把流量从出版商网站引走」。这份内部证词直指AI模型训练数据与内容生态之间的深层矛盾。若被法庭采信，将显著强化出版商的索赔依据，加速AI版权规则的确立，影响整个生成式AI行业的合规走向。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "钻石细丝给芯片降温",
+          "body": "韩国学者Ruoff在《National Materials》发表展望，提出把金刚石长成细丝为芯片散热。金刚石导热率约2200瓦每米开尔文且绝缘，是理想散热材料，却极难长成细丝。他设计三条生长路线，用碳同位素标记验证，若成批实现，可解芯片热点散热难题，支撑算力密度持续提升。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17444"
+        },
+        {
+          "id": "05",
+          "title": "AI设计CPU被泼冷水",
+          "body": "OpenAI的GPT-Ada仅凭书面规格设计出64位RISC-V处理器核心，吞吐量达参考设计5倍，AMD称AI驱动芯片设计拐点提前到来。但分析师伯克泼冷水：5倍性能来自仿真，未披露制程与流片结果，芯片后端物理设计才是真正难关，AI造芯仍需流片验证。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17443"
+        },
+        {
+          "id": "06",
+          "title": "八条公理重构工业仿真",
+          "body": "中国团队物原科技发布通用物理基础模型TensorAxiom，从八条物理公理出发，用超一亿仿真样本预训练，在12领域30项工业任务达工业级精度，仿真提速千倍。其与GPT Astra协同20分钟完成设计闭环优化，风洞实测整车阻力降幅超OpenAI同类研究，为AI设计万物补上物理验证底座。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17434"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "世界最大望远镜穹顶首转",
+          "body": "世界最大光学望远镜ELT的穹顶在智利完成首次半圈转动测试。这座高约80米、重数千吨的穹顶守护着直径39米的主镜，是望远镜建设的关键节点。此次成功转动标志ELT朝最早2028年首次观测迈出重要一步，届时这台「世界最大天眼」将以远超哈勃的解析力改写人类对宇宙的认知。",
+          "source": "Hacker News",
+          "source_url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
+        },
+        {
+          "id": "08",
+          "title": "后千禧年数学难题开题",
+          "body": "数学家John Baez开始逐日发布「后千禧年难题」系列，为七个千禧年大奖难题各提出一个更难的升级版，首个已上线。他先通俗解释旧难题与近期进展，再给出新问题。这一举动重新激活数学界对重大开放问题的公共讨论，也为新一代研究者指明攻坚方向，有望引导未来数年的研究议程。",
+          "source": "Hacker News",
+          "source_url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+        },
+        {
+          "id": "09",
+          "title": "什么才是量子编程语言",
+          "body": "一篇技术博客反思量子编程语言的本质：许多所谓量子编程语言不过是Python内嵌的电路库，靠装饰器解析抽象语法树实现，距离真正的量子语言尚有距离。作者以自己两次实现量子语言（含Qwerty）的经历，探讨语言设计如何真正贴合量子计算语义，为量子软件生态提供清醒审视。",
+          "source": "Hacker News",
+          "source_url": "https://abhamra.com/blog/what-makes-a-quantum-pl/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "电刺激唤醒脊髓47人",
+          "body": "凯斯勒基金会团队在PNAS发表迄今规模最大的脊髓电刺激研究，47名运动完全性瘫痪患者全部恢复不同程度自主运动，一名瘫痪近39年者能控制5个下肢关节。微弱电流「唤醒」残存神经纤维，81%患者可控至少4个关节。这颠覆完全瘫痪不可逆的认知，为脊髓损伤康复开辟新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17438"
+        },
+        {
+          "id": "11",
+          "title": "曾泽华AI4S科研平台",
+          "body": "斯坦福联培博士曾泽华从计算生物学转向AI4S创业，其开源多组学社区OmicVerse已成生物学家常用工具。他发现科研智能体设计的算法超过自己三年成果，遂构建虚拟胚胎Dynode与多智能体框架OmicOS，试图为AI赋予科学家的「科研品位」，让AI从读论文、跑算法走向自主选题与建模。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17432"
+        },
+        {
+          "id": "12",
+          "title": "数百论文藏随机生成数据",
+          "body": "两名「科学侦探」发起元科学审计，发现数百篇声称真实实验的论文，其数据实为用简单种子如42、0或123随机生成。几起发现引发轰动，逼得一位诺奖得主周末重分析数据。这暴露学术文献造假的系统性漏洞，为科研诚信敲响警钟，也凸显AI时代数据审计的紧迫性。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+        }
+      ]
+    }
+  ]
+}
