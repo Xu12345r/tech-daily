@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-28",
+  "weekday": "周一",
+  "lunar": "农历十一月二十",
+  "cover_quote": "不积跬步，无以至千里；不积小流，无以成江海。—— 荀子",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "22个虚拟宇宙考验AI科研",
+          "body": "普林斯顿等机构构建DiscoverPhysics评测系统，让16款大模型在22个物理规律各异的虚拟宇宙中自主设计实验、提出假说。表现最好的Claude Fable 5五次尝试可破解72.7%的世界。但AI也会陷入思维定式，曾把暗物质信号误判为噪声，为量化AI科研原创能力提供新标尺。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17449"
+        },
+        {
+          "id": "02",
+          "title": "日本年度词点破AI失业潮",
+          "body": "日本权威词典出版社三省堂将「gyurareru」评为2026年度词汇，这个动词意为「被AI超越或夺走工作」，源自对生成式AI冲击职场的普遍焦虑。评选方表示，该词精准捕捉了技术迭代下劳动者的不安，也折射出全球范围内人与AI关系正在发生的深刻转变。",
+          "source": "Hacker News",
+          "source_url": "https://www.nippon.com/en/articles/-/58275"
+        },
+        {
+          "id": "03",
+          "title": "谷歌为Gemini加破译防护",
+          "body": "谷歌DeepMind为Gemini加入专用的密码分析防护机制，防止模型被滥用于破解加密或协助攻击。这一安全举措回应了外界对大模型能力边界的长期担忧，也为AI公司如何在模型层面内置安全护栏树立了范例，推动负责任的AI部署逐步成为行业共识与标准。",
+          "source": "Hacker News",
+          "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "英伟达占全球EUV产能近一成",
+          "body": "研究机构Epoch分析显示，英伟达AI芯片2026年消耗全球约6%至9%的极紫外光刻产能，远高于2023年的1%。这反映出AI算力需求对先进制程的强劲拉动，也让英伟达在半导体供应链中占据举足轻重的地位，深刻重塑晶圆代工产能的分配格局，凸显算力竞赛的激烈程度。",
+          "source": "Hacker News",
+          "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        },
+        {
+          "id": "05",
+          "title": "2027芯片荒或再加剧",
+          "body": "美国对华芯片出口管制升级后，中国或祭出稀土出口禁令反制，可能切断美国获取稀土及相关制造设备的渠道。分析人士称，此举将拖慢全球芯片生产，令2027年芯片荒进一步加剧。这场博弈正从贸易延伸到半导体供应链，暴露出全球芯片产业的脆弱性，为各国敲响供应链警钟。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+        },
+        {
+          "id": "06",
+          "title": "美国AI算力2028翻五倍",
+          "body": "阿波罗公司报告指出，美国AI算力到2028年将增长逾五倍，数据中心与芯片投资成为主要驱动力。这凸显AI基础设施竞赛的加速，也预示着电力、散热等配套资源将承受巨大压力。算力扩张正成为大国科技竞争的核心变量，也考验着电网与能源供应的承载能力，催生巨量基础设施投资。",
+          "source": "Hacker News",
+          "source_url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "SpaceX交代乌星链限制",
+          "body": "SpaceX首次发布长篇声明，澄清其在乌克兰的Starlink与Starshield服务限制，否认关于卫星互联网被滥用的指控。随着民主党即将掌控国会，该公司希望平息这场争议。此事凸显商业航天力量在地缘冲突中日益重要的角色，也引发对私企掌控战略通信的广泛讨论。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        },
+        {
+          "id": "08",
+          "title": "SHA-512遭新型碰撞攻击",
+          "body": "研究人员发布对SHA-512哈希函数的全新碰撞攻击，该算法长期被视为安全性极高的加密标准，广泛应用于数字签名与密码存储。这项发现虽尚未直接破解，却动摇了其理论安全基础，促使业界加速向更稳健的哈希算法迁移，对全球密码基础设施产生深远影响，引发安全界高度警惕。",
+          "source": "Hacker News",
+          "source_url": "https://eprint.iacr.org/2026/3595"
+        },
+        {
+          "id": "09",
+          "title": "欧洲伽利略卫星抗干扰",
+          "body": "欧洲航天局表示，16颗第二代伽利略导航卫星将在未来几年入列，配备全新的信号生成器「大脑」，以应对日益频繁的信号干扰攻击。此举旨在提升欧洲自主导航系统的韧性与可靠性，减少对GPS的依赖，也反映出卫星导航安全正成为大国基础设施竞争的新焦点，凸显导航系统的战略价值。",
+          "source": "Hacker News",
+          "source_url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "AI巨头进军生命科学",
+          "body": "Anthropic首席科学家透露，生物学已成为公司最优先的科研方向，并一次性公布270条生物学猜想、投入1亿美元资助验证。这批由Claude提出的猜想涉及新氨基酸等基础问题，彰显AI从解题走向提出原创科学问题的能力，或将重塑生命科学的研究范式。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17448"
+        },
+        {
+          "id": "11",
+          "title": "粪便检测九成结直肠癌",
+          "body": "科学家开发出新型粪便检测方法，可检出90%的结直肠癌病例，为无创早筛提供了便捷工具。结直肠癌是全球高发癌症，早期发现可大幅提高生存率。这种低成本、易推广的检测有望降低筛查门槛，推动更多人定期检查，从而显著减轻公共医疗系统的负担，有望改写结直肠癌筛查格局。",
+          "source": "Hacker News",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+        },
+        {
+          "id": "12",
+          "title": "二氧化碳变可回收塑料",
+          "body": "日本理化学研究所团队开发出一种反应，可在室温下数秒内将空气中的二氧化碳直接转化为可回收塑料，无需催化剂、加热或加压。这项技术让「碳变塑料」从1969年的设想走向现实，既能固碳又能替代化石塑料；塑料废弃后还可经简单处理把碳固定为石灰石，为高排放的塑料产业开辟了减碳新路径。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        }
+      ]
+    }
+  ]
+}
