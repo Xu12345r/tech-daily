@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-29",
+  "weekday": "周二",
+  "lunar": "农历十一月廿一",
+  "cover_quote": "删繁就简三秋树，领异标新二月花。—— 郑板桥",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "Claude桌面版被曝藏木马",
+          "body": "Anthropic的Claude桌面应用陷入重大争议：一则被大量转发的爆料称其工程师确认软件中植入了「木马」，另有人指控Anthropic窃取研究者成果并封禁账号。事件在Hacker News引发连锁讨论，社区发起DeClaude运动并发布公开信，呼吁用户弃用并备份数据。目前相关指控尚未获官方回应。",
+          "source": "Hacker News",
+          "source_url": "https://twitter.com/addyosmani/status/2137276318526148657"
+        },
+        {
+          "id": "02",
+          "title": "特朗普放行对华AI芯片管制",
+          "body": "美国总统特朗普拒绝签署一项收紧对华先进AI芯片出口的法案，但表示不会否决，法案将在十天后自动生效。他称该法案「误入歧途」并将「严重损害中美关系」。这标志着美国对华芯片出口管制进一步升级，将深刻影响全球半导体供应链与AI算力格局，英伟达、AMD等对华销售的芯片厂商首当其冲。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "id": "03",
+          "title": "两小时AI克隆一个人类",
+          "body": "斯坦福与谷歌DeepMind研究显示，仅约两小时访谈即可让AI较准确复刻一个人的个性，相关研究者创立的公司Simile估值已达20亿美元。初创公司Brox据此为上千名医生打造AI「分身」，供药企开展市场调研，自称回答一致率达87%。这引发人类是否远比想象中更可预测的深层思考。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17453"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "星链用户终端遭全链路破解",
+          "body": "在40C3黑客大会上，安全研究员公布了对SpaceX星链用户终端「碟形天线」的全链路破解：只需接入本地网络，即可通过远程代码执行漏洞配合内核提权逃逸沙箱，全程无需物理接触设备。攻击链涵盖固件分析、musl内存分配器利用与内核漏洞。漏洞已通报SpaceX并获修复。",
+          "source": "Hacker News",
+          "source_url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+        },
+        {
+          "id": "05",
+          "title": "Ansible仓库遭零日入侵",
+          "body": "安全公司Lava披露，Ansible官方软件仓库遭零日漏洞利用入侵，攻击者可借此向全球企业投递恶意组件，构成严重的软件供应链风险。Ansible是广泛用于自动化运维的基础设施工具，此次事件再次警示开源生态在供应链层面的脆弱性，或促使企业加强依赖项的完整性校验与溯源。",
+          "source": "Hacker News",
+          "source_url": "https://lava.security/blog/ansible-galaxy-compromise"
+        },
+        {
+          "id": "06",
+          "title": "施普林格自然遭网攻宕机",
+          "body": "全球学术出版商施普林格·自然自12月24日起遭网络安全事件，旗下Nature、Springer及BioMed Central等数百种期刊官网持续宕机五天，访问时仅显示503错误。公司称已「主动暂停部分系统」并联合外部安全专家评估影响范围。此举令全球科研人员在假期期间无法查阅文献，凸显学术基础设施的脆弱性。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "AI发现1968太空照核爆",
+          "body": "人类在1968年阿波罗8号拍摄的「地出」系列照片中，一直忽视了一个神秘的闪光点：它在相邻帧间由亮转暗直至消失。Anthropic员工用Claude检索NASA档案时发现，这很可能记录了当年中国第8次核试验、当量约300万吨的氢弹爆炸。若确认，它将是唯一一张从太空拍摄的大气层核爆照片。",
+          "source": "Hacker News",
+          "source_url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+        },
+        {
+          "id": "08",
+          "title": "科学家让鱼细胞发出激光",
+          "body": "继孔雀羽毛后，同一团队在APL Photonics上报告，霓虹灯鱼的细胞也能发出激光，成为动物界又一生物激光腔实例。其虹彩并非来自色素，而是几丁质鳞片的周期性纳米结构形成衍射光栅。这项生物光子学发现有望启发新型微型激光器与光学器件的设计思路。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+        },
+        {
+          "id": "09",
+          "title": "火星逆行如何被古人破解",
+          "body": "一篇科普长文回顾了从巴比伦、托勒密到哥白尼、第谷、开普勒，古人如何在无法离开地球的情况下，仅凭夜空中一个移动的光点，推演出火星逆行的真相与两条行星轨道。作者以当事人原话串起这段天文学史，展现精密观测与几何推理如何一步步逼近宇宙的真实图景，堪称天文史科普佳作。",
+          "source": "Hacker News",
+          "source_url": "https://erwinflaming.ca/mars"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "美国煤电占比降至15%",
+          "body": "美国能源信息署最新数据显示，截至2026年10月，全美用电量同比增长3%，但煤炭发电占比不升反降逾6%，仅占约15%，太阳能则逆势增长逾1%。这表明尽管特朗普政府承诺振兴煤炭，煤电的长期衰退并未扭转，清洁能源转型仍在持续推进，与本届政府的能源主张背道而驰。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+        },
+        {
+          "id": "11",
+          "title": "僵尸蚂蚁尸体留存更久",
+          "body": "发表于PeerJ的研究发现，被虫草真菌「僵尸化」的蚂蚁尸体在生态系统中留存的时间显著长于其他节肢动物。这类真菌已有400余种，会驱使宿主爬到植物顶端并咬住叶脉等死，再从头部长出子实体释放孢子。该发现揭示了真菌在塑造森林生态系统与养分循环中的独特作用。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+        },
+        {
+          "id": "12",
+          "title": "全球首款千安时储能电芯",
+          "body": "海辰储能搭载全球首款量产的1175安时千安时级长时储能电芯，推动内蒙古300兆瓦/1200兆瓦时独立储能电站全面并网，全站采用100%构网型设计。该4小时长时储能系统面向电网级储能场景，标志着大容量电芯在构网型储能中的规模化应用迈出关键一步。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        }
+      ]
+    }
+  ]
+}
