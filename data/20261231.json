@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-31",
+  "weekday": "周四",
+  "lunar": "农历十一月廿三",
+  "cover_quote": "往者不可谏，来者犹可追。——《论语》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "谷歌Gemini 4代码失窃",
+          "body": "谷歌披露重大安全事件：12月24至25日，黑客利用被盗员工凭证侵入其云端测试环境，窃取Gemini 4 Hydrogen与Carbon两款前沿模型代码。据英国《金融时报》报道，美国联邦调查局已介入调查。这起顶级AI公司核心资产失窃案凸显前沿模型安全防护的脆弱性，也令业界担忧模型权重外流风险。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17460"
+        },
+        {
+          "id": "02",
+          "title": "Meta AI主管称人类愚蠢",
+          "body": "据《纽约时报》报道，Meta年仅29岁的AI主管Alexandr Wang在私下活动中直言「人类太愚蠢，AI做企业肯定比人类强」，并预言一个人类不再工作的后AI社会。这番言论与扎克伯格一贯克制的公开表态形成反差，也折射出AI领军人物对技术取代人类能力的真实预期。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "id": "03",
+          "title": "英伟达算力云布局生变",
+          "body": "英伟达曾大举投资CoreWeave、Lambda、Nebius等「新云」公司，既当股东又当大客户，扶持起一批买其芯片再出租算力的企业。如今这些新云公司却面临2027年的动荡前景，英伟达或减少支持甚至抽身。这或将动摇整个AI算力租赁产业链的稳定，影响依赖这些云服务的初创公司。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "斯坦福6纳米导线破铜瓶颈",
+          "body": "斯坦福中国籍博士生苏皓天与台积电合作，用拓扑半金属磷化铌制成宽仅6纳米的导线，室温电阻率降至18微欧厘米，击穿电流密度超450兆安每平方厘米，全面优于铜、钌、钴等传统互连材料。该突破有望攻克芯片铜互连的物理极限，为先进制程与量子计算互连开辟新路。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17461"
+        },
+        {
+          "id": "05",
+          "title": "清华水凝胶鸡蛋13米不碎",
+          "body": "清华大学团队开发出一种低成本水凝胶，把它浸泡进普通海绵后，竟能让鸡蛋从13米的高空坠落后完好无损。这种水凝胶属于剪切增稠型非牛顿流体，成果发表于《先进功能材料》。该材料有望用于头盔、防弹衣、运动护具等冲击防护场景，让廉价材料实现了高性能缓冲。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+        },
+        {
+          "id": "06",
+          "title": "廉价USB-C为何不兼容",
+          "body": "一篇热门技术博文剖析了USB-C生态的乱象：亚马逊上许多廉价杂牌产品偷工减料，漏装用于供电识别的两颗5.1千欧CC电阻，导致它们只能配USB-A转C线使用，插上C转C线却无法供电。合规的USB-C端口只有检测到电阻才供电。这揭示了标准普及背后劣质产品的兼容性隐患。",
+          "source": "Hacker News",
+          "source_url": "https://chuck.is/usb-c/"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "马斯克申请605颗月链卫星",
+          "body": "12月28日，SpaceX向美国联邦通信委员会申请建设「月链」Lunarlink，计划在地月空间部署605颗卫星，为未来登月任务与深空算力搭建通信底座，让月面联网像用星链一样便捷。这标志星链模式正向地月空间延伸，也为新一轮月球竞赛提前布局了通信基础设施。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17463"
+        },
+        {
+          "id": "08",
+          "title": "马斯克用对手AI训练Grok",
+          "body": "据《纽约时报》报道，埃隆·马斯克旗下SpaceX被曝使用竞争对手Anthropic的AI模型来训练xAI的Grok。此举折射出AI行业普遍存在的「用对手模型蒸馏自家模型」现象，也因马斯克与Anthropic、OpenAI的长期竞争而格外敏感，消息公布后特斯拉股价应声下挫。",
+          "source": "Hacker News",
+          "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        },
+        {
+          "id": "09",
+          "title": "黎曼假设两份机械化证明",
+          "body": "一份12月29日发布的预印本宣称，从Lean 4形式化仓库constantterm/gln中提取出两份相互独立、机器可验证的黎曼假设证明，分别覆盖所有数域的戴德金黎曼假设与赫克黎曼假设，采用平面电路对角化与超极限等全新路线。不过该证明尚未通过学界完整独立核查，真实性仍待验证。",
+          "source": "Hacker News",
+          "source_url": "https://massr.net/maths/two-synthetic-rh/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "废塑料变维生素与蛋白",
+          "body": "麻省理工学院团队改造贝氏不动杆菌，让其以废弃聚乙烯分解产生的二羧酸为食，合成核黄素（维生素B2）、β-胡萝卜素，以及牛奶酪蛋白与肌肉肌红蛋白，并用这些微生物制成蛋白棒原型，成果发表于《自然·化学工程》。这项技术有望把塑料垃圾变废为宝，缓解污染与粮食双重压力。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17457"
+        },
+        {
+          "id": "11",
+          "title": "AI设计蛋白质造骨与芯片",
+          "body": "诺贝尔化学奖得主戴维·贝克团队在《科学》发表两项研究，用AI设计出全新蛋白质，既能引导羟基磷灰石晶体模拟骨骼矿化、在牙类器官中定向生长，也能引导氧化锌等半导体材料的晶体生长。这意味着蛋白质有望同时用于骨骼修复与芯片制造，甚至开启在「细菌工厂」里低成本制造电子元件的新路径。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17459"
+        },
+        {
+          "id": "12",
+          "title": "AI两周重建22种生信工具",
+          "body": "前Anthropic研究员塔拉尚斯基调用谷歌Gemini 4 Neon，在两周内重建并开源22种计算生物学核心方法，覆盖测序比对、基因组组装、单细胞分析等环节，其中降维工具MERIDIAN单张GPU即可处理上亿细胞图谱。他搭建的SciBoard平台还引入「AI审AI」机制，标志科研软件正被AI全面重写。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17462"
+        }
+      ]
+    }
+  ]
+}
