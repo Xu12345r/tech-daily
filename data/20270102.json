@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-02",
+  "weekday": "周六",
+  "lunar": "农历十一月廿五",
+  "cover_quote": "千里之行，始于足下。——《老子》",
+  "categories": [
+    {
+      "name": "AI&数字化",
+      "icon": "🤖",
+      "items": [
+        {
+          "id": "01",
+          "title": "微软AI掌门预言外星智能",
+          "body": "微软AI首席执行官、DeepMind联合创始人苏莱曼发布2027年十五项预测，称年底前将出现比任何人类都更聪明的外星智能，生物学迎来一年顶十年式突破。他同时警告自维持智能体可能失控扎根数据中心，呼吁监管递归自我改进，并预言人形机器人年出货量将超十万台。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17469"
+        },
+        {
+          "id": "02",
+          "title": "Anthropic隐私事件致歉",
+          "body": "Anthropic首席技术官帕蒂尔就近期两起用户隐私事件公开道歉，承认公司在隐私保护与反欺诈系统上存在失误，承诺全面审查供应商关系并删除不必要数据。事件暴露出头部AI公司在数据合规上的漏洞，可能引发用户信任危机，并加速监管机构对AI数据采集的审查收紧。",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "id": "03",
+          "title": "微软发布TRELLIS.3模型",
+          "body": "微软开源TRELLIS.3，一款面向智能体时代的统一三维生成模型，采用无变分自编码器架构，可直接生成高保真三维资产。这标志着三维内容生成从辅助工具升级为智能体可直接调用的底层能力，有望大幅加速游戏、影视与具身智能场景的三维资产生产，上线后迅速登顶Hacker News热榜。",
+          "source": "Hacker News",
+          "source_url": "https://microsoft.github.io/TRELLIS.3/"
+        }
+      ]
+    },
+    {
+      "name": "硬科技&半导体",
+      "icon": "🔧",
+      "items": [
+        {
+          "id": "04",
+          "title": "谷歌AI芯片产量追平英伟达",
+          "body": "据路透社报道，谷歌预计2027年在台积电等代工厂的AI芯片产量将追平英伟达；甲骨文拟向博通借款至多157亿美元，采购OpenAI自研芯片Jalapeño再回租给OpenAI。定制AI芯片进入大规模放量期，卖芯片的英伟达与造芯片的大模型公司开始互相争夺对方市场。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17466"
+        },
+        {
+          "id": "05",
+          "title": "AI威胁密码算法提前淘汰",
+          "body": "美国NSA等五部门发布联合声明，首次点名受前沿AI数学发现威胁的四类密码技术，P-256、Ed25519等椭圆曲线算法被提前八年淘汰。NIST在相隔仅两月后大幅压缩迁移时间表，表明AI正以超预期速度冲击互联网加密底座，倒逼全球加速后量子密码迁移。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17465"
+        },
+        {
+          "id": "06",
+          "title": "华为乾崑智驾投入近200亿",
+          "body": "华为乾崑智驾2026年研发投入接近200亿元，其中云端训练算力投入80亿元，云端智算规模达60 EFLOPS，约占全国智算总规模的2%。这显示智能驾驶竞争正从单车算法转向云端算力与数据闭环，头部厂商的算力壁垒正在快速抬高，进一步拉大与追赶者的差距。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        }
+      ]
+    },
+    {
+      "name": "航天&物理",
+      "icon": "🚀",
+      "items": [
+        {
+          "id": "07",
+          "title": "美批8.8万颗卫星太空数据中心",
+          "body": "美国联邦通信委员会批准星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心，要求2033年底前发射首颗卫星。这是继SpaceX之后又一大规模太空数据中心获批，标志太空算力竞赛正式开启，或将重塑全球数据中心的能耗与地理格局，把算力从地面搬入轨道。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        },
+        {
+          "id": "08",
+          "title": "肥皂泡模拟量子涡旋",
+          "body": "清华大学赵宇与徐海涛团队在肥皂膜中重现了量子流体中的涡旋结构，成果发表于《科学进展》。他们发现水与洗洁精薄膜中的波纹与量子流体遵循相同的数学规律，意味着可用廉价的桌面实验模拟极低温下的量子现象，为研究难以直接观测的量子系统提供新工具，大幅降低了相关实验门槛。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+        },
+        {
+          "id": "09",
+          "title": "冷聚变研究仍在推进",
+          "body": "《量子杂志》撰文审视冷聚变研究现状，指出该领域虽无法解决能源危机，但围绕奇异原子的研究仍在活跃推进，持续拓展物理学的边界。冷聚变虽饱受争议，其延续至今的学术探索表明，看似被否定的方向仍可能孕育基础物理的新发现，例如用缪子催化的核聚变路径仍在实验室探索。",
+          "source": "Quanta Magazine",
+          "source_url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+        }
+      ]
+    },
+    {
+      "name": "生物&能源",
+      "icon": "🧬",
+      "items": [
+        {
+          "id": "10",
+          "title": "万米级浮空风电试验成功",
+          "body": "我国在西藏完成万米级浮空风电验证试验，充氦浮空平台将发电模块送至万米高空，最大驻空海拔达10017米，刷新系留浮空器驻空纪录。这阶段性验证了高空风力发电的工程可行性，将可利用风能高度边界拓展至万米量级，为清洁能源开辟新来源，助推双碳目标实现。",
+          "source": "36Kr",
+          "source_url": "https://36kr.com"
+        },
+        {
+          "id": "11",
+          "title": "细菌碎片重置细胞时钟",
+          "body": "爱丁堡大学与加州大学圣克鲁斯分校团队发现，细菌碎片也能重置细胞内部生物钟，接触细菌可使小鼠细胞的昼夜节律偏移多达12小时，死菌同样有效。这揭示微生物是此前被忽视的计时信号，为理解昼夜节律紊乱与菌群的关系提供全新视角，也为改善睡眠与代谢健康提供干预思路。",
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+        },
+        {
+          "id": "12",
+          "title": "清华CellMSA看懂细胞",
+          "body": "清华大学AIR学院聂再清团队联合水木分子推出单细胞表示学习算法CellMSA，从AlphaFold借鉴多序列比对思路，用一组参照细胞帮AI精准识别细胞状态，论文已被NeurIPS 2026收录。其血液细胞分类准确率达96.2%，为构建虚拟细胞和药物研发奠定基础。",
+          "source": "MIT Technology Review",
+          "source_url": "https://www.mittrchina.com/news/detail/17468"
+        }
+      ]
+    }
+  ]
+}
